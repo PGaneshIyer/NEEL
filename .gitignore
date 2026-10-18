@@ -58,3 +58,8 @@ workflow/analysis
 workflow/cache/
 *.bak_*
 *Repaired.pptx
+workflow/runs/example/
+workflow/runs/demo/
+workflow/batch/example_*
+workflow/batch/demo_*
+workflow/examples/results_example.csv

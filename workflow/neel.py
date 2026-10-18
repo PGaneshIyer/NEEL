@@ -112,8 +112,13 @@ def parse(A):
     for d in dirs:
         full = os.path.join(HERE, d); req = json.load(open(os.path.join(full, "request.json"))) if os.path.isfile(os.path.join(full, "request.json")) else {}
         row = {"req_id": req.get("req_id", os.path.basename(d)), "config": req.get("config", os.path.basename(d) if os.path.basename(d) in ("fm", "ferri") else ""), "calc": req.get("calc", ""), "run_dir": d}
+        try:
+            from pymatgen.core import Structure
+            s = Structure.from_file(os.path.join(full, "POSCAR")); row["formula"] = s.composition.formula.replace(" ", ""); row["n_atoms"] = len(s)
+        except Exception:
+            pass
         row.update(_outcar_numbers(full)); rows.append(row)
-    cols = ["req_id", "config", "calc", "run_dir", "status", "ionic_steps", "E0_eV", "constrained", "volume_A3", "pressure_kB", "total_moment_uB", "tm_moment_total_uB", "tm_moment_avg_uB", "re_moment_avg_uB", "re_spd_avg_uB", "site_moments", "warnings"]
+    cols = ["req_id", "config", "calc", "run_dir", "formula", "n_atoms", "status", "ionic_steps", "E0_eV", "constrained", "volume_A3", "pressure_kB", "total_moment_uB", "tm_moment_total_uB", "tm_moment_avg_uB", "re_moment_avg_uB", "re_spd_avg_uB", "site_moments", "warnings"]
     out = A.out or os.path.splitext(A.manifest)[0] + "_results.csv"
     with open(out, "w", newline="") as f:
         f.write(CONTRACT + "\n"); w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore"); w.writeheader(); w.writerows(rows)

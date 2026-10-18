@@ -1,0 +1,5 @@
+# neel-contract v1
+req_id,structure,calc,re_el,config,potcar_set,group,walltime_hint_min,note
+ex_001,runs/light/Nd/new-Cm/CoFe6NdY_lre/relax/POSCAR,fc_relax,Nd,,mp,example,120,one-calculation label on a light-RE finalist
+ex_002,runs/sb/R3Fe3Sb7/Gd/fm/POSCAR,pair_locked,Gd,fm,gd4f,example,60,Gd pair on the Sb-bridge cell
+ex_003,runs/sb/R3Fe3Sb7/Gd/fm/POSCAR,pair_locked,Gd,ferri,gd4f,example,60,
