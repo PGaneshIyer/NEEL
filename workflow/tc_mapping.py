@@ -144,28 +144,31 @@ def fit(relax_dir, jrt_meV=None):
             mom_fm = np.array(moms)
     if len(E) < 3 or mom_fm is None:
         return None
-    # design: E_c = E0 - sum_shell J_shell * X_shell(c),  X_shell(c) = 1/2 sum_pairs s_i s_j m_i m_j /4
+    # One effective J over the first+second TM shell (two-shell fits are ill-conditioned on cells
+    # where the AFM patterns move both shells together). E_c = E0 - J * X(c),
+    # X(c) = 1/2 sum_pairs s_i s_j m_i m_j / 4 ;  pairs that the patterns never reverse carry no information.
     m = np.abs(mom_fm)
-    rows, y = [], []
-    for c, e in E.items():
-        p = pats[c]
-        x = [0.5 * sum(p[i] * p[j] * m[i] * m[j] / 4 for i, j in pairs[sh]) for sh in (1, 2)]
-        rows.append([1.0, -x[0], -x[1]]); y.append(e)
-    coef, *_ = np.linalg.lstsq(np.array(rows), np.array(y), rcond=None)
-    J1, J2 = coef[1], coef[2]
-    # mean field: per TM site, J0_i = sum_j J_ij m_i m_j / 4 ; Tc from the largest eigenvalue of the site-site matrix
+    allpairs = pairs[1] + pairs[2]
+    X = np.array([0.5 * sum(pats[c][i] * pats[c][j] * m[i] * m[j] / 4 for i, j in allpairs) for c in E])
+    y = np.array(list(E.values()))
+    A = np.c_[np.ones(len(X)), -X]
+    coef, *_ = np.linalg.lstsq(A, y, rcond=None)
+    J1, J2 = coef[1], 0.0
+    # how many antiparallel pairs did the best AFM pattern actually create? (0 => the pattern failed)
+    n_anti = {c: sum(1 for i, j in allpairs if pats[c][i] * pats[c][j] < 0) for c in E}
     n = len(s); Mx = np.zeros((n, n))
-    for sh, J in ((1, J1), (2, J2)):
-        for i, j in pairs[sh]:
-            Mx[i, j] += J * m[i] * m[j] / 4
+    for i, j in allpairs:
+        Mx[i, j] += J1 * m[i] * m[j] / 4
     sub = Mx[np.ix_(idx, idx)]
     lam = np.max(np.linalg.eigvals(sub).real)
     tc_mf = (2.0 / 3.0) * lam / KB
-    if jrt_meV:
-        # crude RE-TM addition: raises the eigenvalue by ~ J_RT^2 term; report separately
-        pass
+    # the cruder, pattern-independent estimate: Tc ~ dE(most-AFM - FM) / (3 k_B N_TM) * (N_pairs_total / N_pairs_reversed)
+    best = max((c for c in E if c != "FM"), key=lambda c: E[c] - E["FM"])
+    frac = n_anti[best] / max(1, len(allpairs))
+    tc_simple = (E[best] - E["FM"]) / (3 * KB * len(idx)) / max(frac, 1e-6) if frac > 0 else float("nan")
     return {"J1_meV": 1000 * J1, "J2_meV": 1000 * J2, "configs": list(E), "Tc_MF_K": tc_mf, "Tc_RPA_K": RPA * tc_mf,
-            "E_AFMz_minus_FM_meV_perTM": 1000 * (E.get("AFMz", np.nan) - E["FM"]) / len(idx)}
+            "E_AFMz_minus_FM_meV_perTM": 1000 * (E.get("AFMz", np.nan) - E["FM"]) / len(idx),
+            "best_afm": best, "frac_pairs_reversed": frac, "Tc_simple_K": tc_simple}
 
 
 def main():
@@ -192,12 +195,14 @@ def main():
         open(A.out, "w").write("\n".join(made) + "\n")
         print(f"{len(made)} static runs -> {os.path.relpath(A.out, HERE)}")
     for rd in A.fit:
+        if not os.path.isfile(os.path.join(rd.rstrip("/"), "..", "tc", "FM", "POSCAR")):
+            print(f"{os.path.basename(os.path.dirname(rd.rstrip('/'))):<20} no tc/ statics (relax unfinished) - skipped"); continue
         r = fit(rd.rstrip("/"))
         name = os.path.basename(os.path.dirname(rd.rstrip("/")))
         if r is None:
             print(f"{name:<22} incomplete"); continue
-        print(f"{name:<22} J1={r['J1_meV']:6.1f} meV  J2={r['J2_meV']:6.1f}  dE(AFMz-FM)={r['E_AFMz_minus_FM_meV_perTM']:6.0f} meV/TM  "
-              f"Tc_MF={r['Tc_MF_K']:5.0f} K  Tc_RPA~{r['Tc_RPA_K']:5.0f} K  ({','.join(r['configs'])})")
+        print(f"{name:<20} J={r['J1_meV']:5.1f} meV  best AFM {r['best_afm']:<5} reversed {100*r['frac_pairs_reversed']:3.0f}% pairs  "
+              f"dE={1000*0+r['E_AFMz_minus_FM_meV_perTM']:5.0f} meV/TM(AFMz)  Tc_MF={r['Tc_MF_K']:5.0f} K  Tc_RPA~{r['Tc_RPA_K']:5.0f} K  Tc_simple~{r['Tc_simple_K']:5.0f} K")
 
 
 if __name__ == "__main__":

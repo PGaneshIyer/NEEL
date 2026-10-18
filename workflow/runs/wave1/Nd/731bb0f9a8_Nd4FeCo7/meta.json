@@ -1,0 +1,16 @@
+{
+ "cid": "731bb0f9a8",
+ "wave": 1,
+ "tag": "host:Co7Fe7Gd4_sub:Nd",
+ "source": "campaign",
+ "parent": "Co7Fe7Gd4_sub",
+ "formula": "Nd4(FeCo)7",
+ "re_el": "Nd",
+ "h_pred": "0.16",
+ "h_sd": "0.031",
+ "gap_pred_meV": "88.0",
+ "Ms_proj_T": "1.612",
+ "E_hull_meV": "5.3",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

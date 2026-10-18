@@ -1,0 +1,16 @@
+{
+ "cid": "683ead7623",
+ "wave": 1,
+ "tag": "master:DyFe34Pr3:Sm",
+ "source": "master",
+ "parent": "DyFe34Pr3",
+ "formula": "Pr3SmFe34",
+ "re_el": "Sm",
+ "h_pred": "0.209",
+ "h_sd": "0.032",
+ "gap_pred_meV": "168.0",
+ "Ms_proj_T": "1.633",
+ "E_hull_meV": "0.9",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

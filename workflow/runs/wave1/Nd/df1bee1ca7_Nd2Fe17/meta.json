@@ -1,0 +1,16 @@
+{
+ "cid": "df1bee1ca7",
+ "wave": 1,
+ "tag": "master:ErFe34Nd3:Nd",
+ "source": "master",
+ "parent": "ErFe34Nd3",
+ "formula": "Nd2Fe17",
+ "re_el": "Nd",
+ "h_pred": "0.198",
+ "h_sd": "0.029",
+ "gap_pred_meV": "109.0",
+ "Ms_proj_T": "1.889",
+ "E_hull_meV": "-6.4",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

@@ -1,0 +1,733 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.24 (MiKTeX 22.1) (preloaded format=pdflatex 2026.9.9)  13 OCT 2026 07:29
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**./main.tex
+(main.tex
+LaTeX2e <2026-06-01>
+L3 programming layer <2026-08-10>
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/base/ar
+ticle.cls
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/base/si
+ze11.clo
+File: size11.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count276
+\c@section=\count277
+\c@subsection=\count278
+\c@subsubsection=\count279
+\c@paragraph=\count280
+\c@subparagraph=\count281
+\c@figure=\count282
+\c@table=\count283
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen150
+)
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/geometr
+y/geometry.sty
+Package: geometry 2026/03/07 v6.0 Page Geometry
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/graphic
+s/keyval.sty
+Package: keyval 2026-05-17 v1.15 key=value parser (DPC)
+\KV@toks@=\toks17
+)
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/generic/iftex
+/ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/generic/iftex
+/iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+))
+\Gm@cnth=\count284
+\Gm@cntv=\count285
+\c@Gm@tempcnt=\count286
+\Gm@bindingoffset=\dimen151
+\Gm@wd@mp=\dimen152
+\Gm@odd@mp=\dimen153
+\Gm@even@mp=\dimen154
+\Gm@layoutwidth=\dimen155
+\Gm@layoutheight=\dimen156
+\Gm@layouthoffset=\dimen157
+\Gm@layoutvoffset=\dimen158
+\Gm@dimlist=\toks18
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/geometr
+y/geometry.cfg))
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/graphic
+s/graphicx.sty
+Package: graphicx 2026-05-17 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/graphic
+s/graphics.sty
+Package: graphics 2026-05-17 v1.4h Standard LaTeX Graphics (DPC,SPQR)
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/graphic
+s/trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/graphic
+s-cfg/graphics.cfg
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 106.
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/graphic
+s-def/pdftex.def
+File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen159
+\Gin@req@width=\dimen160
+)
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/booktab
+s/booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen161
+\lightrulewidth=\dimen162
+\cmidrulewidth=\dimen163
+\belowrulesep=\dimen164
+\belowbottomsep=\dimen165
+\aboverulesep=\dimen166
+\abovetopsep=\dimen167
+\cmidrulesep=\dimen168
+\cmidrulekern=\dimen169
+\defaultaddspace=\dimen170
+\@cmidla=\count287
+\@cmidlb=\count288
+\@aboverulesep=\dimen171
+\@belowrulesep=\dimen172
+\@thisruleclass=\count289
+\@lastruleclass=\count290
+\@thisrulewidth=\dimen173
+)
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/amsmath
+/amsmath.sty
+Package: amsmath 2026/05/19 v2.18d AMS math features
+\@mathmargin=\skip51
+
+For additional information on amsmath, use the `?' option.
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/amsmath
+/amstext.sty
+Package: amstext 2024/11/17 v2.01 AMS text
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/amsmath
+/amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks19
+\ex@=\dimen174
+))
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/amsmath
+/amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen175
+)
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/amsmath
+/amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count291
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count292
+\leftroot@=\count293
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count294
+\DOTSCASE@=\count295
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box53
+\strutbox@=\box54
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen176
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count296
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count297
+\dotsspace@=\muskip17
+\c@parentequation=\count298
+\dspbrk@lvl=\count299
+\tag@help=\toks20
+\row@=\count300
+\column@=\count301
+\maxfields@=\count302
+\andhelp@=\toks21
+\eqnshift@=\dimen177
+\alignsep@=\dimen178
+\tagshift@=\dimen179
+\tagwidth@=\dimen180
+\totwidth@=\dimen181
+\lineht@=\dimen182
+\@envbody=\toks22
+\multlinegap=\skip52
+\multlinetaggap=\skip53
+\mathdisplay@stack=\toks23
+LaTeX Info: Redefining \[ on input line 2965.
+LaTeX Info: Redefining \] on input line 2966.
+)
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/amsfont
+s/amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/amsfont
+s/amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+))
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/natbib/
+natbib.sty
+Package: natbib 2010/09/13 8.31b (PWD, AO)
+\bibhang=\skip54
+\bibsep=\skip55
+LaTeX Info: Redefining \cite on input line 694.
+\c@NAT@ctr=\count303
+)
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/hyperre
+f/hyperref.sty
+Package: hyperref 2026-06-17 v7.01r Hypertext links for LaTeX
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/kvsetke
+ys/kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+)
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/generic/kvdef
+inekeys/kvdefinekeys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+)
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/generic/pdfes
+cape/pdfescape.sty
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/generic/ltxcm
+ds/ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/generic/pdfte
+xcmds/pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/generic/infwa
+rerr/infwarerr.sty
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+))
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/hycolor
+/hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+)
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/hyperre
+f/nameref.sty
+Package: nameref 2026-01-29 v2.58 Cross-referencing by name of section
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/refcoun
+t/refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+)
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/generic/getti
+tlestring/gettitlestring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/kvoptio
+ns/kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+))
+\c@section@level=\count304
+)
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/etoolbo
+x/etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count305
+)
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/generic/strin
+genc/stringenc.sty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
+)
+)
+\@linkdim=\dimen183
+\Hy@linkcounter=\count306
+\Hy@pagecounter=\count307
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/hyperre
+f/pd1enc.def
+File: pd1enc.def 2026-06-17 v7.01r Hyperref: PDFDocEncoding definition (HO)
+Now handling font encoding PD1 ...
+... no UTF-8 mapping file for font encoding PD1
+)
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/generic/intca
+lc/intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count308
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/hyperre
+f/puenc.def
+File: puenc.def 2026-06-17 v7.01r Hyperref: PDF Unicode definition (HO)
+Now handling font encoding PU ...
+... no UTF-8 mapping file for font encoding PU
+)
+Package hyperref Info: Hyper figures OFF on input line 4199.
+Package hyperref Info: Link nesting OFF on input line 4204.
+Package hyperref Info: Hyper index ON on input line 4207.
+Package hyperref Info: Plain pages OFF on input line 4214.
+Package hyperref Info: Backreferencing OFF on input line 4219.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4466.
+\c@Hy@tempcnt=\count309
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/url/url
+.sty
+\Urlmuskip=\muskip18
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4805.
+\XeTeXLinkMargin=\dimen184
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/generic/bitse
+t/bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/generic/bigin
+tcalc/bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count310
+\Field@Width=\dimen185
+\Fld@charsize=\dimen186
+Package hyperref Info: Hyper figures OFF on input line 6091.
+Package hyperref Info: Link nesting OFF on input line 6096.
+Package hyperref Info: Hyper index ON on input line 6099.
+Package hyperref Info: backreferencing OFF on input line 6106.
+Package hyperref Info: Link coloring OFF on input line 6111.
+Package hyperref Info: Link coloring with OCG OFF on input line 6116.
+Package hyperref Info: PDF/A mode OFF on input line 6121.
+\Hy@abspage=\count311
+\c@Item=\count312
+\c@Hfootnote=\count313
+)
+Package hyperref Info: Driver (autodetected): hpdftex.
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/hyperre
+f/hpdftex.def
+File: hpdftex.def 2026-06-17 v7.01r Hyperref driver for pdfTeX
+\Fld@listcount=\count314
+\c@bookmark@seq@number=\count315
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/rerunfi
+lecheck/rerunfilecheck.sty
+Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/generic/uniqu
+ecounter/uniquecounter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+84.
+)
+\Hy@SectionHShift=\skip56
+)
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/xcolor/
+xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/graphic
+s-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/graphic
+s/mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+)
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/lineno/
+lineno.sty
+Package: lineno 2026/03/08 line numbers on paragraphs v5.9
+\linenopenalty=\count316
+\output=\toks24
+\linenoprevgraf=\count317
+\linenumbersep=\dimen187
+\linenumberwidth=\dimen188
+\c@linenumber=\count318
+\c@pagewiselinenumber=\count319
+\c@LN@truepage=\count320
+\c@internallinenumber=\count321
+\c@internallinenumbers=\count322
+\quotelinenumbersep=\dimen189
+\bframerule=\dimen190
+\bframesep=\dimen191
+\bframebox=\box55
+\@LN@amsmath@ams@eqpen=\count323
+)
+Package hyperref Info: Option `colorlinks' set `true' on input line 4.
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/l3kerne
+l/l3backend-pdftex.def
+File: l3backend-pdftex.def 2026-08-10 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count324
+) (main.aux)
+\openout1 = `main.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 22.
+LaTeX Font Info:    ... okay on input line 22.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 22.
+LaTeX Font Info:    ... okay on input line 22.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 22.
+LaTeX Font Info:    ... okay on input line 22.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 22.
+LaTeX Font Info:    ... okay on input line 22.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 22.
+LaTeX Font Info:    ... okay on input line 22.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 22.
+LaTeX Font Info:    ... okay on input line 22.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 22.
+LaTeX Font Info:    ... okay on input line 22.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 22.
+LaTeX Font Info:    ... okay on input line 22.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 22.
+LaTeX Font Info:    ... okay on input line 22.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(65.44142pt, 466.62503pt, 65.44142pt)
+* v-part:(T,H,B)=(65.44142pt, 714.164pt, 65.44142pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=466.62503pt
+* \textheight=714.164pt
+* \oddsidemargin=-6.82857pt
+* \evensidemargin=-6.82857pt
+* \topmargin=-43.82857pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=11.0pt
+* \footskip=30.0pt
+* \marginparwidth=50.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/context/base/
+mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count325
+\scratchdimen=\dimen192
+\scratchbox=\box56
+\nofMPsegments=\count326
+\nofMParguments=\count327
+\everyMPshowfont=\toks25
+\MPscratchCnt=\count328
+\MPscratchDim=\dimen193
+\MPnumerator=\count329
+\makeMPintoPDFobject=\count330
+\everyMPtoPDFconversion=\toks26
+)
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/epstopd
+f-pkg/epstopdf-base.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/00mikte
+x/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+))
+Package hyperref Info: Link coloring ON on input line 22.
+ (main.out) (main.out)
+\@outlinefile=\write3
+\openout3 = `main.out'.
+
+LaTeX Font Info:    Trying to load font information for U+msa on input line 24.
+
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/amsfont
+s/umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 24.
+
+
+(/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/tex/latex/amsfont
+s/umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+
+Package natbib Warning: Citation `vishina2020' on page 1 undefined on input lin
+e 54.
+
+
+Package natbib Warning: Citation `kovacs2021' on page 1 undefined on input line
+ 54.
+
+
+Package natbib Warning: Citation `korner2016' on page 1 undefined on input line
+ 55.
+
+
+Package natbib Warning: Citation `herper2022' on page 1 undefined on input line
+ 55.
+
+
+Package natbib Warning: Citation `nelson2019' on page 1 undefined on input line
+ 56.
+
+
+Package natbib Warning: Citation `degennes1962' on page 1 undefined on input li
+ne 64.
+
+
+
+[1
+
+{/Users/g5q/Library/Application Support/MiKTeX/texmfs/data/fonts/map/pdftex/pdf
+tex.map}]
+
+Package natbib Warning: Citation `williams1983' on page 2 undefined on input li
+ne 76.
+
+
+Package natbib Warning: Citation `coey1990' on page 2 undefined on input line 7
+7.
+
+
+LaTeX Warning: Reference `eq:lf' on page 2 undefined on input line 81.
+
+
+LaTeX Warning: Reference `eq:lf' on page 2 undefined on input line 114.
+
+
+
+[2]
+<figures/gap_vs_h.png, id=117, 520.344pt x 361.35pt>
+File: figures/gap_vs_h.png Graphic file (type png)
+<use figures/gap_vs_h.png>
+Package pdftex.def Info: figures/gap_vs_h.png  used on input line 121.
+(pdftex.def)             Requested size: 373.30144pt x 259.251pt.
+<figures/trends_neighbours.png, id=124, 505.89pt x 354.123pt>
+File: figures/trends_neighbours.png Graphic file (type png)
+<use figures/trends_neighbours.png>
+Package pdftex.def Info: figures/trends_neighbours.png  used on input line 141.
+
+(pdftex.def)             Requested size: 228.64882pt x 160.05632pt.
+<figures/trends_geometry.png, id=125, 693.792pt x 332.08064pt>
+File: figures/trends_geometry.png Graphic file (type png)
+<use figures/trends_geometry.png>
+Package pdftex.def Info: figures/trends_geometry.png  used on input line 142.
+(pdftex.def)             Requested size: 228.64882pt x 109.44pt.
+
+
+[3 <./figures/gap_vs_h.png>]
+
+LaTeX Warning: Reference `eq:lf' on page 4 undefined on input line 170.
+
+
+Overfull \hbox (173.69322pt too wide) in paragraph at lines 165--175
+ [][] 
+ []
+
+<figures/principles_effects.png, id=155, 534.798pt x 332.08064pt>
+File: figures/principles_effects.png Graphic file (type png)
+<use figures/principles_effects.png>
+Package pdftex.def Info: figures/principles_effects.png  used on input line 178
+.
+(pdftex.def)             Requested size: 289.30524pt x 179.64517pt.
+
+LaTeX Warning: Reference `eq:lf' on page 4 undefined on input line 185.
+
+
+LaTeX Warning: Reference `fig:transfer' on page 4 undefined on input line 190.
+
+
+
+[4 <./figures/trends_neighbours.png> <./figures/trends_geometry.png>]
+<figures/h_transfer.png, id=174, 722.7pt x 310.761pt>
+File: figures/h_transfer.png Graphic file (type png)
+<use figures/h_transfer.png>
+Package pdftex.def Info: figures/h_transfer.png  used on input line 205.
+(pdftex.def)             Requested size: 443.29234pt x 190.61661pt.
+
+
+[5 <./figures/principles_effects.png> <./figures/h_transfer.png>]
+
+[6]
+Overfull \hbox (31.65576pt too wide) in paragraph at lines 287--290
+\OT1/cmtt/m/n/10.95 / / github . com / PGaneshIyer / NEEL$[][]\OT1/cmr/m/n/10.9
+5 . VASP PAW potentials are not redistributed; POTCAR specifications
+ []
+
+
+Overfull \hbox (35.00996pt too wide) in paragraph at lines 296--297
+[]\OT1/cmr/m/n/10.95 [MAGNITO programme; NERSC allocation m2113 (Perlmutter); C
+NMS/ORNL; co-author contributions.][] 
+ []
+
+(main.bbl
+Underfull \hbox (badness 3826) in paragraph at lines 66--71
+[]\OT1/cmr/m/n/10.95 Tao et al.  High-throughput discovery of magnetic rare-ear
+th--transition-metal alloys.
+ []
+
+
+
+[7])
+
+Package natbib Warning: There were undefined citations.
+
+
+
+[8] (main.aux)
+ ***********
+LaTeX2e <2026-06-01>
+L3 programming layer <2026-08-10>
+ ***********
+
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `main.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+Package rerunfilecheck Info: Checksums for `main.out':
+(rerunfilecheck)             Before: 06F43C44238EAC058358A18C1582CB5F;2791
+(rerunfilecheck)             After:  D41D8CD98F00B204E9800998ECF8427E;0.
+ ) 
+Here is how much of TeX's memory you used:
+ 11490 strings out of 469380
+ 178545 string characters out of 2457429
+ 616628 words of memory out of 3000000
+ 40358 multiletter control sequences out of 15000+600000
+ 638254 words of font info for 81 fonts, out of 8000000 for 9000
+ 0 hyphenation exceptions out of 8191
+ 74i,9n,79p,560b,596s stack positions out of 5000i,500n,10000p,200000b,80000s
+
+pdfTeX warning (dest): name{section.4} has been referenced but does not exist, 
+replaced by a fixed one
+
+
+pdfTeX warning (dest): name{subsection.3.5} has been referenced but does not ex
+ist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{subsection.3.4} has been referenced but does not ex
+ist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{subsection.3.3} has been referenced but does not ex
+ist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{subsection.3.2} has been referenced but does not ex
+ist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{subsection.3.1} has been referenced but does not ex
+ist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{section.3} has been referenced but does not exist, 
+replaced by a fixed one
+
+
+pdfTeX warning (dest): name{subsection.2.4} has been referenced but does not ex
+ist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{subsection.2.3} has been referenced but does not ex
+ist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{subsection.2.2} has been referenced but does not ex
+ist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{subsection.2.1} has been referenced but does not ex
+ist, replaced by a fixed one
+
+
+pdfTeX warning (dest): name{section.2} has been referenced but does not exist, 
+replaced by a fixed one
+
+
+pdfTeX warning (dest): name{section.1} has been referenced but does not exist, 
+replaced by a fixed one
+
+</Users/g5q/Library/Application Support/MiKTeX/texmfs/install/fonts/type1/publi
+c/amsfonts/cm/cmbx10.pfb></Users/g5q/Library/Application Support/MiKTeX/texmfs/
+install/fonts/type1/public/amsfonts/cm/cmbx12.pfb></Users/g5q/Library/Applicati
+on Support/MiKTeX/texmfs/install/fonts/type1/public/amsfonts/cm/cmex10.pfb></Us
+ers/g5q/Library/Application Support/MiKTeX/texmfs/install/fonts/type1/public/am
+sfonts/cm/cmmi10.pfb></Users/g5q/Library/Application Support/MiKTeX/texmfs/inst
+all/fonts/type1/public/amsfonts/cm/cmmi12.pfb></Users/g5q/Library/Application S
+upport/MiKTeX/texmfs/install/fonts/type1/public/amsfonts/cm/cmmi7.pfb></Users/g
+5q/Library/Application Support/MiKTeX/texmfs/install/fonts/type1/public/amsfont
+s/cm/cmmi8.pfb></Users/g5q/Library/Application Support/MiKTeX/texmfs/install/fo
+nts/type1/public/amsfonts/cm/cmr10.pfb></Users/g5q/Library/Application Support/
+MiKTeX/texmfs/install/fonts/type1/public/amsfonts/cm/cmr12.pfb></Users/g5q/Libr
+ary/Application Support/MiKTeX/texmfs/install/fonts/type1/public/amsfonts/cm/cm
+r17.pfb></Users/g5q/Library/Application Support/MiKTeX/texmfs/install/fonts/typ
+e1/public/amsfonts/cm/cmr7.pfb></Users/g5q/Library/Application Support/MiKTeX/t
+exmfs/install/fonts/type1/public/amsfonts/cm/cmr8.pfb></Users/g5q/Library/Appli
+cation Support/MiKTeX/texmfs/install/fonts/type1/public/amsfonts/cm/cmss8.pfb><
+/Users/g5q/Library/Application Support/MiKTeX/texmfs/install/fonts/type1/public
+/amsfonts/cm/cmsy10.pfb></Users/g5q/Library/Application Support/MiKTeX/texmfs/i
+nstall/fonts/type1/public/amsfonts/cm/cmsy7.pfb></Users/g5q/Library/Application
+ Support/MiKTeX/texmfs/install/fonts/type1/public/amsfonts/cm/cmsy8.pfb></Users
+/g5q/Library/Application Support/MiKTeX/texmfs/install/fonts/type1/public/amsfo
+nts/cm/cmti10.pfb></Users/g5q/Library/Application Support/MiKTeX/texmfs/install
+/fonts/type1/public/amsfonts/cm/cmtt10.pfb>
+Output written on main.pdf (8 pages, 943129 bytes).
+PDF statistics:
+ 313 PDF objects out of 1000 (max. 8388607)
+ 61 named destinations out of 1000 (max. 500000)
+ 130 words of extra memory for PDF output out of 10000 (max. 10000000)
+

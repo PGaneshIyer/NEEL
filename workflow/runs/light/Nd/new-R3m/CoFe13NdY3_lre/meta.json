@@ -1,0 +1,11 @@
+{
+ "name": "CoFe13NdY3_lre",
+ "parent_host": "CoFe13GdY3_sub",
+ "parent_run": "quaternary/Er/new-R3m/CoFe13GdY3_sub",
+ "re": "Nd",
+ "re_potcar": "Nd_3",
+ "polytype": "new-R3m",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 medium relaxed cell",
+ "purpose": "light-RE Ms + h (5d method)"
+}

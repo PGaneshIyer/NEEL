@@ -1,0 +1,16 @@
+{
+ "cid": "c75a85e628",
+ "wave": 1,
+ "tag": "host:AlC3Fe16Gd2_sub:Sm",
+ "source": "credible",
+ "parent": "AlC3Fe16Gd2_sub",
+ "formula": "Sm2AlFe16C3",
+ "re_el": "Sm",
+ "h_pred": "0.123",
+ "h_sd": "0.031",
+ "gap_pred_meV": "98.0",
+ "Ms_proj_T": "1.516",
+ "E_hull_meV": "-25.4",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

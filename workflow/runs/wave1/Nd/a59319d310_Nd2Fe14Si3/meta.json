@@ -1,0 +1,16 @@
+{
+ "cid": "a59319d310",
+ "wave": 1,
+ "tag": "master:Er2Fe14Si3:Nd",
+ "source": "master",
+ "parent": "Er2Fe14Si3",
+ "formula": "Nd2Fe14Si3",
+ "re_el": "Nd",
+ "h_pred": "0.149",
+ "h_sd": "0.029",
+ "gap_pred_meV": "82.0",
+ "Ms_proj_T": "1.68",
+ "E_hull_meV": "5.0",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

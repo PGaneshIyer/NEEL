@@ -1,0 +1,16 @@
+{
+ "cid": "bb07fc4f58",
+ "wave": 1,
+ "tag": "master:C3Fe17Tb2:Nd",
+ "source": "master",
+ "parent": "C3Fe17Tb2",
+ "formula": "Nd2Fe17C3",
+ "re_el": "Nd",
+ "h_pred": "0.135",
+ "h_sd": "0.031",
+ "gap_pred_meV": "74.0",
+ "Ms_proj_T": "1.813",
+ "E_hull_meV": "-31.9",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

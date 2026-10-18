@@ -1,0 +1,16 @@
+{
+ "cid": "bfcebbdc7a",
+ "wave": 1,
+ "tag": "host:Ce2Fe29Gd2Si5_sub:Nd",
+ "source": "credible",
+ "parent": "Ce2Fe29Gd2Si5_sub",
+ "formula": "Ce2Nd2Fe29Si5",
+ "re_el": "Nd",
+ "h_pred": "0.154",
+ "h_sd": "0.029",
+ "gap_pred_meV": "85.0",
+ "Ms_proj_T": "1.598",
+ "E_hull_meV": "-10.2",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

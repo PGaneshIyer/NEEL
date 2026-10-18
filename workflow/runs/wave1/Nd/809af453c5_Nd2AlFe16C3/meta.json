@@ -1,0 +1,16 @@
+{
+ "cid": "809af453c5",
+ "wave": 1,
+ "tag": "host:AlC3Fe16Gd2_sub:Nd",
+ "source": "credible",
+ "parent": "AlC3Fe16Gd2_sub",
+ "formula": "Nd2AlFe16C3",
+ "re_el": "Nd",
+ "h_pred": "0.12",
+ "h_sd": "0.031",
+ "gap_pred_meV": "66.0",
+ "Ms_proj_T": "1.71",
+ "E_hull_meV": "-34.6",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

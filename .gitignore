@@ -52,3 +52,9 @@ myscript.sh
 workflow/runs-light/
 workflow/runs-pool/
 all_candidates_master.csv.bak_before_recovery
+
+# carve-out: analysis tables now live in the MENTOR repo (workflow/analysis is a local symlink)
+workflow/analysis
+workflow/cache/
+*.bak_*
+*Repaired.pptx

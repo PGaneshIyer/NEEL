@@ -1,0 +1,16 @@
+{
+ "cid": "cbcb73c10b",
+ "wave": 1,
+ "tag": "gen:0e6bbb13d4_C1.CIF:Nd",
+ "source": "interstitial",
+ "parent": "0e6bbb13d4_C1.CIF",
+ "formula": "NdZnFe11C",
+ "re_el": "Nd",
+ "h_pred": "0.145",
+ "h_sd": "0.029",
+ "gap_pred_meV": "80.0",
+ "Ms_proj_T": "1.732",
+ "E_hull_meV": "26.8",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

@@ -1,0 +1,16 @@
+{
+ "cid": "e22eed3f46",
+ "wave": 1,
+ "tag": "master:CFe17Ho2:Sm",
+ "source": "master",
+ "parent": "CFe17Ho2",
+ "formula": "Sm2Fe17C",
+ "re_el": "Sm",
+ "h_pred": "0.155",
+ "h_sd": "0.031",
+ "gap_pred_meV": "125.0",
+ "Ms_proj_T": "1.672",
+ "E_hull_meV": "14.9",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

@@ -1,0 +1,16 @@
+{
+ "cid": "ad20c6a26c",
+ "wave": 1,
+ "tag": "host:Fe7Gd4Os_sub:Nd",
+ "source": "campaign",
+ "parent": "Fe7Gd4Os_sub",
+ "formula": "Nd4Fe7Os",
+ "re_el": "Nd",
+ "h_pred": "0.207",
+ "h_sd": "0.031",
+ "gap_pred_meV": "114.0",
+ "Ms_proj_T": "1.606",
+ "E_hull_meV": "26.2",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

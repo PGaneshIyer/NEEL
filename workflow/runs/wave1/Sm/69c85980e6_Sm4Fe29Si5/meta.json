@@ -1,0 +1,16 @@
+{
+ "cid": "69c85980e6",
+ "wave": 1,
+ "tag": "master:Fe29Si5Tb4:Sm",
+ "source": "master",
+ "parent": "Fe29Si5Tb4",
+ "formula": "Sm4Fe29Si5",
+ "re_el": "Sm",
+ "h_pred": "0.161",
+ "h_sd": "0.031",
+ "gap_pred_meV": "129.0",
+ "Ms_proj_T": "1.509",
+ "E_hull_meV": "-7.6",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

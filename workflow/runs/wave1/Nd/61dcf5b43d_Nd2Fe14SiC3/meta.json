@@ -1,0 +1,16 @@
+{
+ "cid": "61dcf5b43d",
+ "wave": 1,
+ "tag": "host:C3Fe14GdNdSi3_sub:Nd",
+ "source": "credible",
+ "parent": "C3Fe14GdNdSi3_sub",
+ "formula": "Nd2Fe14(SiC)3",
+ "re_el": "Nd",
+ "h_pred": "0.099",
+ "h_sd": "0.029",
+ "gap_pred_meV": "55.0",
+ "Ms_proj_T": "1.591",
+ "E_hull_meV": "-53.0",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

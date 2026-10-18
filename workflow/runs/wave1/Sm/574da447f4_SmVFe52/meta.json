@@ -1,0 +1,16 @@
+{
+ "cid": "574da447f4",
+ "wave": 1,
+ "tag": "host:Fe5GdV_nat:Sm",
+ "source": "credible",
+ "parent": "Fe5GdV_nat",
+ "formula": "Sm(VFe5)2",
+ "re_el": "Sm",
+ "h_pred": "0.165",
+ "h_sd": "0.031",
+ "gap_pred_meV": "132.0",
+ "Ms_proj_T": "1.531",
+ "E_hull_meV": "2.6",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

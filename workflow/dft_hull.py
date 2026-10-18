@@ -60,18 +60,18 @@ def make(rd, out):
 
 
 def mp_entries(chemsys_list):
-    cache = os.path.join(HERE, "analysis", "light_re", "mp_gga_entries.json")
+    cache = os.path.join(HERE, "analysis", "light_re", "mp_gga_entries_v2.json")
     store = json.load(open(cache)) if os.path.isfile(cache) else {}
     k = key()
     for c in chemsys_list:
         if c in store:
             continue
         for t in range(3):
-            r = requests.get(MP, headers={"X-API-KEY": k}, params={"chemsys": c, "_fields": "material_id,formula_pretty,energy_per_atom,nsites,composition,energy_above_hull,theoretical", "_limit": 1000}, timeout=120)
+            r = requests.get(MP, headers={"X-API-KEY": k}, params={"chemsys": c, "_fields": "material_id,formula_pretty,energy_per_atom,formation_energy_per_atom,nsites,composition,energy_above_hull,theoretical", "_limit": 1000}, timeout=120)
             if r.status_code == 200:
                 break
             time.sleep(5)
-        store[c] = [{"id": d["material_id"], "formula": d["formula_pretty"], "epa": d["energy_per_atom"], "comp": d["composition"], "ehull": d["energy_above_hull"], "theoretical": d.get("theoretical")} for d in r.json()["data"] if d.get("energy_per_atom") is not None]
+        store[c] = [{"id": d["material_id"], "formula": d["formula_pretty"], "epa": d["energy_per_atom"], "efpa": d.get("formation_energy_per_atom"), "comp": d["composition"], "ehull": d["energy_above_hull"], "theoretical": d.get("theoretical")} for d in r.json()["data"] if d.get("energy_per_atom") is not None]
         json.dump(store, open(cache, "w"))
     return store
 
@@ -105,18 +105,34 @@ def fit(dirs, mu_n):
             for sub in combinations(els, k):
                 systems.add("-".join(sub))
     store = mp_entries(sorted(systems))
+    # MP total energies are NOT comparable with ours for the rare earths (MP's Nd/Sm references sit ~20 eV/atom
+    # off our Nd_3/Sm_3 energies), so the hull is built on FORMATION energies: MP's formation_energy_per_atom
+    # for the competitors, and E - sum x_i E_i(element, OUR potentials) for our compound, with E_i from
+    # runs/elements/<El>/relax (MP-compatible settings, same POTCARs). Elements are then at 0 by construction.
+    eref = {}
+    for el in sorted({e.symbol for _, c, _ in ours for e in c.elements}):
+        oc = os.path.join(HERE, "runs", "elements", el, "relax", "OUTCAR")
+        if os.path.isfile(oc):
+            e_el, done = final_energy(oc)
+            if done and e_el is not None:
+                nat = len(Structure.from_file(os.path.join(HERE, "runs", "elements", el, "relax", "POSCAR")))
+                eref[el] = e_el / nat
+    missing = {e.symbol for _, c, _ in ours for e in c.elements} - set(eref)
+    if missing:
+        print("elemental references not yet available for:", sorted(missing), "- run batch/elements_runs.txt first"); return
     for name, comp, e in ours:
         els = {el.symbol for el in comp.elements}
-        entries = [PDEntry(Composition(d["comp"]), d["epa"] * Composition(d["comp"]).num_atoms, name=d["formula"])
-                   for c, lst in store.items() if set(c.split("-")) <= els for d in lst]
-        me = PDEntry(comp, e, name=name)
+        entries = [PDEntry(Composition(d["comp"]), d["efpa"] * Composition(d["comp"]).num_atoms, name=d["formula"])
+                   for c, lst in store.items() if set(c.split("-")) <= els for d in lst if d.get("efpa") is not None]
+        entries += [PDEntry(Composition(el), 0.0, name=el) for el in els]
+        ef = e - sum(comp[el] * eref[el.symbol] for el in comp.elements)       # our formation energy, total
+        me = PDEntry(comp, ef, name=name)
         pd = PhaseDiagram(entries)
         decomp, eh = pd.get_decomp_and_e_above_hull(me, allow_negative=True)
         row = {"compound": name, "formula": comp.reduced_formula, "E_hull_DFT_meV": round(1000 * eh, 1),
                "decomposition": " + ".join(f"{v:.2f} {k.name}" for k, v in sorted(decomp.items(), key=lambda kv: -kv[1]))}
         if "N" in els and mu_n:
-            n2 = min(d["epa"] for d in store.get("N", []))          # N2 reference per atom
-            gpd = GrandPotentialPhaseDiagram(entries + [me], {Element("N"): n2 + mu_n})
+            gpd = GrandPotentialPhaseDiagram(entries + [me], {Element("N"): mu_n})   # formation-energy scale: N2 at 0
             # stability under open N: is our entry on the grand-potential hull?
             stable = any(ent.original_entry.name == name for ent in gpd.stable_entries)
             row["stable_at_muN"] = stable; row["mu_N_shift_eV"] = mu_n

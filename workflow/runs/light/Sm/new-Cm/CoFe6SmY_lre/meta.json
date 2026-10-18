@@ -1,0 +1,11 @@
+{
+ "name": "CoFe6SmY_lre",
+ "parent_host": "CoFe6GdY_sub",
+ "parent_run": "quaternary/Tb/new-Cm/CoFe6GdY_sub",
+ "re": "Sm",
+ "re_potcar": "Sm_3",
+ "polytype": "new-Cm",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 medium relaxed cell",
+ "purpose": "light-RE Ms + h (5d method)"
+}

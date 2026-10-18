@@ -1,0 +1,16 @@
+{
+ "cid": "aeac48bc72",
+ "wave": 1,
+ "tag": "master:Er3Fe34Nd:Nd",
+ "source": "master",
+ "parent": "Er3Fe34Nd",
+ "formula": "Nd2Fe17",
+ "re_el": "Nd",
+ "h_pred": "0.179",
+ "h_sd": "0.029",
+ "gap_pred_meV": "99.0",
+ "Ms_proj_T": "1.903",
+ "E_hull_meV": "-3.4",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

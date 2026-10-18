@@ -1,0 +1,16 @@
+{
+ "cid": "0d4a199105",
+ "wave": 2,
+ "tag": "gen:GdCrFe11_gen_Imm2.CIF:Sm",
+ "source": "generated",
+ "parent": "GdCrFe11_gen_Imm2.CIF",
+ "formula": "SmCrFe11",
+ "re_el": "Sm",
+ "h_pred": "0.16",
+ "h_sd": "0.009",
+ "gap_pred_meV": "129.0",
+ "Ms_proj_T": "1.669",
+ "E_hull_meV": "5.7",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

@@ -1,0 +1,16 @@
+{
+ "cid": "6bcd36482b",
+ "wave": 1,
+ "tag": "master:Er4Fe23Y2:Nd",
+ "source": "master",
+ "parent": "Er4Fe23Y2",
+ "formula": "Nd4Y2Fe23",
+ "re_el": "Nd",
+ "h_pred": "0.204",
+ "h_sd": "0.029",
+ "gap_pred_meV": "113.0",
+ "Ms_proj_T": "1.631",
+ "E_hull_meV": "21.7",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

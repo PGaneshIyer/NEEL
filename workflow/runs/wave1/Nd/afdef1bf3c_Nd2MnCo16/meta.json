@@ -1,0 +1,16 @@
+{
+ "cid": "afdef1bf3c",
+ "wave": 1,
+ "tag": "host:Co16Gd2Mn_18h_mnanti_sub:Nd",
+ "source": "campaign",
+ "parent": "Co16Gd2Mn_18h_mnanti_sub",
+ "formula": "Nd2MnCo16",
+ "re_el": "Nd",
+ "h_pred": "0.149",
+ "h_sd": "0.029",
+ "gap_pred_meV": "82.0",
+ "Ms_proj_T": "1.524",
+ "E_hull_meV": "7.5",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

@@ -1,0 +1,16 @@
+{
+ "cid": "26350780db",
+ "wave": 1,
+ "tag": "host:Fe9GdHfTa_sub:Nd",
+ "source": "campaign",
+ "parent": "Fe9GdHfTa_sub",
+ "formula": "NdHfTaFe9",
+ "re_el": "Nd",
+ "h_pred": "0.144",
+ "h_sd": "0.029",
+ "gap_pred_meV": "79.0",
+ "Ms_proj_T": "1.547",
+ "E_hull_meV": "23.0",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

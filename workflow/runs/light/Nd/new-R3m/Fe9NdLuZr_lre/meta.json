@@ -1,0 +1,11 @@
+{
+ "name": "Fe9NdLuZr_lre",
+ "parent_host": "Fe9GdLuZr_sub",
+ "parent_run": "quaternary/Ho/new-R3m/Fe9GdLuZr_sub",
+ "re": "Nd",
+ "re_potcar": "Nd_3",
+ "polytype": "new-R3m",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 medium relaxed cell",
+ "purpose": "light-RE Ms + h (5d method)"
+}

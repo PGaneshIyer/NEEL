@@ -1,0 +1,11 @@
+{
+ "name": "Al2Fe10Nd_lre",
+ "parent_host": "Al2Fe10Gd_sub",
+ "parent_run": "ternary/Er/new-Immm/Al2Fe10Gd_sub",
+ "re": "Nd",
+ "re_potcar": "Nd_3",
+ "polytype": "new-Immm",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 medium relaxed cell",
+ "purpose": "light-RE Ms + h (5d method)"
+}

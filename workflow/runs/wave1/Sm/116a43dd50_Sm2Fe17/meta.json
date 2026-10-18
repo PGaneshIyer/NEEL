@@ -1,0 +1,16 @@
+{
+ "cid": "116a43dd50",
+ "wave": 1,
+ "tag": "gen:Gd2Fe17_gen_R-3m.CIF:Sm",
+ "source": "generated",
+ "parent": "Gd2Fe17_gen_R-3m.CIF",
+ "formula": "Sm2Fe17",
+ "re_el": "Sm",
+ "h_pred": "0.195",
+ "h_sd": "0.031",
+ "gap_pred_meV": "157.0",
+ "Ms_proj_T": "1.682",
+ "E_hull_meV": "0.1",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

@@ -1,0 +1,16 @@
+{
+ "cid": "7041fe7d2e",
+ "wave": 2,
+ "tag": "host:Fe11GdW_nat:Nd:Co",
+ "source": "hosts+Co",
+ "parent": "Fe11GdW_nat",
+ "formula": "NdFe10CoW",
+ "re_el": "Nd",
+ "h_pred": "0.153",
+ "h_sd": "0.019",
+ "gap_pred_meV": "85.0",
+ "Ms_proj_T": "1.752",
+ "E_hull_meV": "30.0",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

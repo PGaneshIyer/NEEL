@@ -1,0 +1,16 @@
+{
+ "cid": "a72a5cd614",
+ "wave": 2,
+ "tag": "gen:298d5d73c9_C1.CIF:Sm",
+ "source": "interstitial",
+ "parent": "298d5d73c9_C1.CIF",
+ "formula": "SmTaFe11C",
+ "re_el": "Sm",
+ "h_pred": "0.118",
+ "h_sd": "0.023",
+ "gap_pred_meV": "95.0",
+ "Ms_proj_T": "1.575",
+ "E_hull_meV": "23.0",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

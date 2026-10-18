@@ -1,0 +1,16 @@
+{
+ "cid": "3d3b254384",
+ "wave": 1,
+ "tag": "master:Al2Dy2Fe15:Nd",
+ "source": "master",
+ "parent": "Al2Dy2Fe15",
+ "formula": "Nd2Al2Fe15",
+ "re_el": "Nd",
+ "h_pred": "0.174",
+ "h_sd": "0.03",
+ "gap_pred_meV": "96.0",
+ "Ms_proj_T": "1.695",
+ "E_hull_meV": "22.1",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

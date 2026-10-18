@@ -1,0 +1,16 @@
+{
+ "cid": "9f19a0826d",
+ "wave": 2,
+ "tag": "master:Fe11ReTb:Sm",
+ "source": "master",
+ "parent": "Fe11ReTb",
+ "formula": "SmFe11Re",
+ "re_el": "Sm",
+ "h_pred": "0.137",
+ "h_sd": "0.011",
+ "gap_pred_meV": "110.0",
+ "Ms_proj_T": "1.67",
+ "E_hull_meV": "3.3",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

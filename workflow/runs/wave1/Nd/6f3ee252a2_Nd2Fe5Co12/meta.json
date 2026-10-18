@@ -1,0 +1,16 @@
+{
+ "cid": "6f3ee252a2",
+ "wave": 1,
+ "tag": "master:Co12Fe5Ho2:Nd",
+ "source": "master",
+ "parent": "Co12Fe5Ho2",
+ "formula": "Nd2Fe5Co12",
+ "re_el": "Nd",
+ "h_pred": "0.146",
+ "h_sd": "0.03",
+ "gap_pred_meV": "80.0",
+ "Ms_proj_T": "1.608",
+ "E_hull_meV": "-1.3",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

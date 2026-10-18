@@ -1,0 +1,16 @@
+{
+ "cid": "a3a69ed465",
+ "wave": 1,
+ "tag": "gen:GdAlFe11_gen_Imm2.CIF:Nd",
+ "source": "generated",
+ "parent": "GdAlFe11_gen_Imm2.CIF",
+ "formula": "NdAlFe11",
+ "re_el": "Nd",
+ "h_pred": "0.18",
+ "h_sd": "0.029",
+ "gap_pred_meV": "99.0",
+ "Ms_proj_T": "1.794",
+ "E_hull_meV": "6.5",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

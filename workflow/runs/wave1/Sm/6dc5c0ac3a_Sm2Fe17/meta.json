@@ -1,0 +1,16 @@
+{
+ "cid": "6dc5c0ac3a",
+ "wave": 1,
+ "tag": "master:Er3Fe34Sm:Sm",
+ "source": "master",
+ "parent": "Er3Fe34Sm",
+ "formula": "Sm2Fe17",
+ "re_el": "Sm",
+ "h_pred": "0.183",
+ "h_sd": "0.031",
+ "gap_pred_meV": "147.0",
+ "Ms_proj_T": "1.69",
+ "E_hull_meV": "2.2",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

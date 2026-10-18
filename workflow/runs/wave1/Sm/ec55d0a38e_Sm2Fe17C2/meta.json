@@ -1,0 +1,16 @@
+{
+ "cid": "ec55d0a38e",
+ "wave": 1,
+ "tag": "master:C2Fe17Tb2:Sm",
+ "source": "master",
+ "parent": "C2Fe17Tb2",
+ "formula": "Sm2Fe17C2",
+ "re_el": "Sm",
+ "h_pred": "0.147",
+ "h_sd": "0.031",
+ "gap_pred_meV": "118.0",
+ "Ms_proj_T": "1.652",
+ "E_hull_meV": "0.6",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

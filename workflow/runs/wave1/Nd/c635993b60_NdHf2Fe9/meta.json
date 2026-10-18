@@ -1,0 +1,16 @@
+{
+ "cid": "c635993b60",
+ "wave": 1,
+ "tag": "host:Fe9GdHf2_sub:Nd",
+ "source": "credible",
+ "parent": "Fe9GdHf2_sub",
+ "formula": "NdHf2Fe9",
+ "re_el": "Nd",
+ "h_pred": "0.148",
+ "h_sd": "0.029",
+ "gap_pred_meV": "81.0",
+ "Ms_proj_T": "1.515",
+ "E_hull_meV": "0.6",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

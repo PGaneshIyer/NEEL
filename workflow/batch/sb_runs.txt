@@ -1,0 +1,9 @@
+runs/sb/R3Fe3Sb7/Gd/fm
+runs/sb/R3Fe3Sb7/Gd/ferri
+runs/sb/R3Fe3Sb7/Nd/relax
+runs/sb/R3Fe3Sb7/Ho/relax
+runs/sb/Fe11Sb/Gd/fm
+runs/sb/Fe11Sb/Gd/ferri
+runs/sb/Fe11Sb/Nd/relax
+runs/sb/Fe12B2Sb/Gd/fm
+runs/sb/Fe12B2Sb/Gd/ferri

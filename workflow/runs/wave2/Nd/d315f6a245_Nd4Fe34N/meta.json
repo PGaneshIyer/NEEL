@@ -1,0 +1,16 @@
+{
+ "cid": "d315f6a245",
+ "wave": 2,
+ "tag": "gen:aeac48bc72_N1.CIF:Nd",
+ "source": "interstitial",
+ "parent": "aeac48bc72_N1.CIF",
+ "formula": "Nd4Fe34N",
+ "re_el": "Nd",
+ "h_pred": "0.166",
+ "h_sd": "0.014",
+ "gap_pred_meV": "92.0",
+ "Ms_proj_T": "1.888",
+ "E_hull_meV": "-3.4",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

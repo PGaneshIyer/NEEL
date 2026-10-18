@@ -1,0 +1,7 @@
+runs/light/Nd/new-Immm/Fe5NdSi_lre/relax
+runs/light/Sm/new-Immm/Fe5SmSi_lre/relax
+runs/light/Nd/new-Immm/Al2Fe10Nd_lre/relax
+runs/light/Sm/new-Immm/Al2Fe10Sm_lre/relax
+runs/light/Nd/new-Immm/Fe5NdV_lre/relax
+runs/light/Sm/new-Immm/Fe5SmV_lre/relax
+runs/light/Nd/new-R-3m/Co9Fe5Nd4_lre/relax

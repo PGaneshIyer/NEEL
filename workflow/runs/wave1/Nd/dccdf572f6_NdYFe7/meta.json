@@ -1,0 +1,16 @@
+{
+ "cid": "dccdf572f6",
+ "wave": 1,
+ "tag": "host:Fe7GdY_sub:Nd",
+ "source": "hosts",
+ "parent": "Fe7GdY_sub",
+ "formula": "NdYFe7",
+ "re_el": "Nd",
+ "h_pred": "0.204",
+ "h_sd": "0.029",
+ "gap_pred_meV": "112.0",
+ "Ms_proj_T": "1.54",
+ "E_hull_meV": "16.8",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

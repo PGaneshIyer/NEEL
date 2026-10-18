@@ -1,0 +1,6 @@
+runs/light/Nd/new-Cm/CoFe6NdY_lre/relax
+runs/light/Sm/new-Cm/CoFe6SmY_lre/relax
+runs/light/Nd/new-Pmmm/Fe10NdY_lre/relax
+runs/light/Sm/new-Pmmm/Fe10SmY_lre/relax
+runs/light/Nd/new-R3m/Fe14NdY3_lre/relax
+runs/light/Sm/new-R3m/Fe14SmY3_lre/relax

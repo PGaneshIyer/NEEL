@@ -1,0 +1,16 @@
+{
+ "cid": "014ab8099a",
+ "wave": 2,
+ "tag": "master:Fe11HoTi:Nd",
+ "source": "master",
+ "parent": "Fe11HoTi",
+ "formula": "NdTiFe11",
+ "re_el": "Nd",
+ "h_pred": "0.155",
+ "h_sd": "0.015",
+ "gap_pred_meV": "86.0",
+ "Ms_proj_T": "1.793",
+ "E_hull_meV": "-0.5",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

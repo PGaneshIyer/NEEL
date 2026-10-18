@@ -1,0 +1,91 @@
+\begin{thebibliography}{14}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Coey(2010)]{coey2010}
+J.~M.~D. Coey.
+\newblock \emph{Magnetism and Magnetic Materials}.
+\newblock Cambridge University Press, 2010.
+
+\bibitem[Herbst(1991)]{herbst1991}
+J.~F. Herbst.
+\newblock R2fe14b materials: Intrinsic properties and technological aspects.
+\newblock \emph{Rev. Mod. Phys.}, 63:\penalty0 819, 1991.
+
+\bibitem[Campbell(1972)]{campbell1972}
+I.~A. Campbell.
+\newblock Indirect exchange for rare earths in metals.
+\newblock \emph{J. Phys. F: Met. Phys.}, 2:\penalty0 L47, 1972.
+
+\bibitem[Brooks et~al.(1991)Brooks, Nordstr{\"o}m, and Johansson]{brooks1991}
+M.~S.~S. Brooks, L.~Nordstr{\"o}m, and B.~Johansson.
+\newblock 3d-5d band magnetism in rare earth-transition metal intermetallics:
+  total and partial magnetic moments of the rfe2 (r = gd-yb) laves phase
+  compounds.
+\newblock \emph{J. Phys.: Condens. Matter}, 3:\penalty0 2357, 1991.
+
+\bibitem[Liebs et~al.(1992)Liebs, Hummler, and F{\"a}hnle]{liebs1992}
+M.~Liebs, K.~Hummler, and M.~F{\"a}hnle.
+\newblock Ab initio calculation of the intersublattice exchange coupling in
+  rare-earth--transition-metal intermetallics.
+\newblock \emph{Phys. Rev. B}, 46:\penalty0 11201, 1992.
+
+\bibitem[Liebs and F{\"a}hnle(1993)]{liebs1993}
+M.~Liebs and M.~F{\"a}hnle.
+\newblock On the mechanism of the intersublattice exchange couplings in
+  rare-earth-transition-metal intermetallics.
+\newblock \emph{J. Magn. Magn. Mater.}, 128:\penalty0 L8--L10, 1993.
+
+\bibitem[Loewenhaupt et~al.(1990)Loewenhaupt, Sosnowska, Taylor, and
+  Osborn]{loewenhaupt1990}
+M.~Loewenhaupt, I.~Sosnowska, A.~Taylor, and R.~Osborn.
+\newblock Rare earth--iron exchange in r2fe14b and r2fe17 from inelastic
+  neutron scattering.
+\newblock \emph{J. Appl. Phys.}, 67:\penalty0 4671, 1990.
+\newblock \todo{verify volume/pages}.
+
+\bibitem[Merchant et~al.(2023)]{merchant2023}
+A.~Merchant et~al.
+\newblock Scaling deep learning for materials discovery.
+\newblock \emph{Nature}, 624:\penalty0 80--85, 2023.
+
+\bibitem[Jain et~al.(2013)]{jain2013}
+A.~Jain et~al.
+\newblock Commentary: The materials project.
+\newblock \emph{APL Mater.}, 1:\penalty0 011002, 2013.
+
+\bibitem[Batatia et~al.(2023)]{batatia2023}
+I.~Batatia et~al.
+\newblock A foundation model for atomistic materials chemistry.
+\newblock \emph{arXiv:2401.00096}, 2023.
+
+\bibitem[Tao et~al.(2026)]{tao2026}
+Tao et~al.
+\newblock High-throughput discovery of magnetic rare-earth--transition-metal
+  alloys.
+\newblock \emph{arXiv:2608.25270}, 2026.
+\newblock \todo{author list}.
+
+\bibitem[Duc et~al.(1998)]{duc1998}
+N.~H. Duc et~al.
+\newblock Early transition metal effects on the gd--fe exchange in gd(fe,v)12
+  and gd(fe,ti)2.
+\newblock \emph{J. Magn. Magn. Mater.}, 177-181:\penalty0 1107--1108, 1998.
+\newblock \todo{verify author list}.
+
+\bibitem[Buschow(1991)]{buschow1988}
+K.~H.~J. Buschow.
+\newblock Permanent magnet materials based on tetragonal rare earth compounds
+  of the type rfe12-xmx.
+\newblock \emph{J. Magn. Magn. Mater.}, 100:\penalty0 79, 1991.
+\newblock \todo{confirm; also J. Appl. Phys. 63, 3130 (1988)}.
+
+\bibitem[de~Mooij and Buschow(1988)]{demooij1988}
+D.~B. de~Mooij and K.~H.~J. Buschow.
+\newblock Some novel ternary thmn12-type compounds.
+\newblock \emph{J. Less-Common Met.}, 136:\penalty0 207--215, 1988.
+
+\end{thebibliography}

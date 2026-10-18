@@ -1,0 +1,300 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{graphicx,booktabs,amsmath,amssymb,natbib,hyperref,xcolor,lineno}
+\hypersetup{colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black}
+\newcommand{\h}{h}
+\newcommand{\dE}{\Delta E}
+\newcommand{\todo}[1]{\textcolor{red}{[#1]}}
+\newcommand{\muB}{\mu_\mathrm{B}}
+
+% Target: npj Computational Materials (Article). Nature-style structure: Abstract, Introduction,
+% Results, Discussion, Methods, Data availability, Code availability, References.
+
+\title{The rare-earth--transition-metal exchange gap is one number:\\
+a 180-compound test of the 4f--5d--3d mechanism and a single-calculation\\
+descriptor for the coupling in light-rare-earth magnets}
+
+\author{P.~Ganesh$^{1,\ast}$ \and \todo{co-authors}\\[4pt]
+\small $^1$Center for Nanophase Materials Sciences, Oak Ridge National Laboratory, Oak Ridge, TN, USA\\
+\small $^\ast$ganeshp@ornl.gov}
+\date{Draft, \today\ --- not for distribution}
+
+\begin{document}
+\maketitle
+\linenumbers
+
+\begin{abstract}
+The exchange coupling between the rare-earth (RE) 4f shell and the Fe or Co 3d lattice is what ties the
+anisotropy of a permanent magnet to its magnetisation, yet it has never been computed at scale: the large
+materials databases carry one ferromagnetically initialised calculation per compound with the 4f frozen in
+the core, and the theory of the coupling rests on nine compounds in three structure types. We report
+density-functional calculations of the RE--TM exchange gap, the energy to reverse the RE moment against
+the TM lattice, for 180 Fe/Co--Gd intermetallics spanning 28 structure types and 25 third elements,
+most of them hypothetical frameworks from generative databases. All 180 are N\'eel ferrimagnets, by 28 to
+371\,meV per RE. The gap is a single linear function of the transition-metal-induced 5d spin polarisation
+on the RE site, $|\dE| = 1574\,\h$\,meV\,$\muB^{-1}$ ($r=0.89$), implying a host-independent intra-atomic
+exchange $I_{4f\text{-}5d}\approx225$\,meV; the TM $d$-band position carries no further information,
+and the per-neighbour coupling varies tenfold, so neighbour counting fails. The exchange constants
+reproduce experiment (GdFe$_2$: $2.97$ vs $2.99\times10^{-22}$\,J) and the de Gennes scaling is confirmed
+with an explicit-4f Tb calculation. Because $\h$ is the quantity a 4f-in-core calculation reports as the
+RE moment, the coupling of any host can be read from one relaxation: on 17 Nd and Sm compounds, including
+the known NdFe$_{10}$V$_2$, SmFe$_{10}$V$_2$ and RFe$_{10}$Si$_2$ phases, the f-in-core polarisation
+tracks the Gd-pair value at $r=0.98$ with a constant ratio of 1.55 (Nd) and 1.62 (Sm). The result turns
+a 30-year-old mechanism into a data-driven descriptor and halves the cost of labelling RE--TM coupling in
+high-throughput magnet discovery.
+\end{abstract}
+
+\section*{Introduction}
+A permanent magnet is judged on three intrinsic quantities---saturation magnetisation, Curie temperature
+and magnetocrystalline anisotropy---and on whether the compound can be made \citep{coey2010,herbst1991}.
+Only the first is cheap to compute: a single spin-polarised calculation gives the Fe or Co moment, and this
+is what the large materials databases provide \citep{jain2013,merchant2023}. The second requires exchange
+constants, the third requires spin--orbit coupling and, in rare-earth (RE) magnets, an explicit treatment
+of the 4f shell, and the databases provide neither. High-throughput searches have therefore concentrated
+on what is computable at scale, the magnetisation of Fe-rich frameworks \citep{vishina2020,vishina2021,kovacs2020} or
+the anisotropy of RE-free intermetallics \citep{korner2016,marathe2023}, with learned models for the Curie
+temperature trained on experimental compilations \citep{nelson2019}. For the RE--TM magnets that still set
+the performance ceiling, the quantity that connects the 4f anisotropy to the 3d magnetisation, the
+RE--TM exchange, has stayed outside the data-driven toolkit.
+
+The physics of that exchange is well understood in outline. Campbell \citep{campbell1972} showed that the
+4f spin cannot couple to the 3d lattice directly and does so through the RE's own 5d electrons: the 4f
+polarises the 5d on the same atom, and the 5d hybridise antiferromagnetically with the TM 3d. The RE spin
+is thus antiparallel to the TM spin in every RE--Fe and RE--Co intermetallic; by de Gennes' projection
+\citep{degennes1962}, heavy rare earths ($J=L+S$) are then ferrimagnetic and light ones ($J=L-S$)
+ferromagnetic, and the coupling energy scales as $(g_J-1)J$ across the series. Brooks, Nordstr\"om and
+Johansson \citep{brooks1991} wrote the first-order form,
+\begin{equation}
+\dE = 2\, I_{4f\text{-}5d}\, S_{4f}\, S_{5d},
+\label{eq:lf}
+\end{equation}
+in which the host enters only through $S_{5d}$, the 5d spin it induces on the RE, and Liebs, Hummler and
+F\"ahnle \citep{liebs1992,liebs1993} confirmed the form by total-energy calculations on NdFe$_2$, GdFe$_2$,
+HoFe$_2$, SmCo$_5$, R$_2$Fe$_{14}$B and Ho$_2$Fe$_{17}$, with exchange constants in agreement with
+inelastic neutron scattering \citep{loewenhaupt1991}. Alongside this sit the empirical rules used to design
+magnets: Fe density sets the magnetisation (the Slater--Pauling and magnetic-valence pictures
+\citep{williams1983}); interstitial N and C expand the lattice and raise both $M_s$ and $T_\mathrm{C}$
+\citep{coey1990}; early transition metals stabilise the ThMn$_{12}$ framework and, in Duc's measurements,
+strengthen the RE--Fe exchange \citep{duc1998}; Co strengthens the 5d--3d coupling \citep{brooks1991}.
+
+What is missing is the quantitative link between these rules and the compounds they are supposed to guide.
+Equation~\eqref{eq:lf} has been tested on prototypes that were already magnets. Whether $I_{4f\text{-}5d}$ is
+really constant across chemically unrelated hosts, whether $S_{5d}$ can be predicted from structure, how
+much the TM band structure contributes beyond it, and how large each design lever actually is, are questions
+that a few compounds cannot answer and that no database contains the data to address. Here we address them
+with a purpose-built dataset: fm/ferri pairs of constrained-then-released PBE+$U$ calculations on 353
+Fe/Co--Gd intermetallics drawn from GNoME, Materials Project, OQMD and Alexandria, of which 180 pass a strict
+set of validity rules. The set was assembled to search for a ferromagnetic heavy-RE compound for the
+MAGNITO programme and found none; its value is that it measures the RE--TM exchange across a chemistry
+no previous study has covered. We show that the gap is governed by one quantity, the TM-tied 5d
+polarisation, with a host-independent exchange integral; that this quantity, not the $d$-band position or
+the neighbour count, is what the design rules act through; and that it is directly measurable in a single
+4f-in-core calculation, which we demonstrate on 17 Nd and Sm compounds including several known ThMn$_{12}$
+phases. The adaptive search that this descriptor enables is described separately.
+
+\section*{Results}
+\subsection*{A 180-compound dataset of RE--TM exchange gaps}
+The dataset (Methods) comprises 180 credible pairs: 123 Fe hosts, 30 Co hosts and 27 mixed; 4 binaries,
+75 ternaries, 81 quaternaries and 20 quinaries; 8 named magnet prototypes (CaCu$_5$-RT$_4$X, Th$_2$Zn$_{17}$
+with and without interstitials, Nd$_2$Fe$_{14}$B, Laves C14 and C15, ThMn$_{12}$, PuNi$_3$) accounting for
+25 pairs and 20 GNoME frameworks labelled by space group accounting for 155. Twenty-five third elements
+appear, led by C, Y, Al, Lu, Si, B, Sc, Zr, Be, Ga and Hf. Every pair is ferrimagnetic: the Gd 4f sits
+antiparallel to the Fe/Co lattice with $|\dE|$ from 28 to 371\,meV per Gd. The lone apparent exception in
+the raw campaign, Co$_{16}$Gd$_2$Mn, was a metastable configuration of a moment-constrained calculation in
+which the Mn spectator sat against Co; released, and at every Co site and at two Mn per cell, it is a
+ferrimagnet by 208--214\,meV per Gd, and the configuration with Mn opposing Co lies 1.2\,eV per cell higher.
+The episode is the origin of the spectator-consistency rule in Methods and is reported for that reason.
+
+\subsection*{The gap is a single function of the 5d polarisation}
+From the two configurations of each pair we extract the TM-tied part of the RE 5d polarisation,
+$\h=-\frac12[m_{5d}(\mathrm{ferri})+m_{5d}(\mathrm{fm})]$, which cancels the part induced by the ion's own
+4f (Methods). Figure~\ref{fig:h} shows $|\dE|$ against $\h$. Across all 180 compounds
+$|\dE|=1574\,\h$\,meV\,$\muB^{-1}$ with $r=0.89$ and $R^2=0.79$ through the origin; using the raw
+ground-state 5d moment instead, which still contains the 4f-induced part, degrades the fit to $r=0.80$.
+With $S_{4f}=7/2$, Eq.~\eqref{eq:lf} gives $I_{4f\text{-}5d}=225$\,meV, in the range obtained for GdFe$_2$
+and R$_2$Fe$_{14}$B by Brooks and by Liebs and F\"ahnle, and now shown to hold to within $\pm20$\,\% across
+hosts with no structural relation to each other. The slope and correlation are unchanged when the 25
+prototype pairs are removed: the law is a property of RE--TM intermetallics, not of the magnets it was
+derived on.
+
+\begin{figure}[t]\centering
+\includegraphics[width=0.8\linewidth]{figures/gap_vs_h.png}
+\caption{\textbf{The RE--TM exchange gap is set by the TM-induced 5d polarisation.} $|\dE|$ per Gd against
+$\h$ for the 180 credible pairs (colour: Fe, Co or mixed host). Dashed: through-origin fit. Circles mark
+compounds with a measured exchange constant; stars give the gap that measurement implies; diamonds are the
+Sm and Y hosts of Ref.~\citep{tao2026} placed by their reported RE moment, which is $\h$ directly.}
+\label{fig:h}
+\end{figure}
+
+\subsection*{What does not matter once $\h$ is known}
+A regression of $\log|\dE|$ on all descriptors (Methods) has $R^2=0.63$ and is dominated by $\h$
+($+0.34$ per standard deviation); the summed neighbour moment adds $+0.19$, RE dilution $+0.10$ and RE--TM
+distance $-0.04$, while the TM $d$-band centre, $d$ occupation and density of states at $E_\mathrm{F}$ are
+indistinguishable from zero. The band structure of the host thus acts on the coupling only through the 5d
+polarisation it produces. The per-neighbour coupling $J_\mathrm{eff}=|\dE|/(2m_\mathrm{Gd}\sum_\mathrm{nn}m_\mathrm{TM})$
+is not a constant (Fig.~\ref{fig:trends}): it spans 0.05 to 1.4\,meV\,$\muB^{-2}$, falls with RE--TM
+distance ($r=-0.61$), and is largest in mixed Fe+Co hosts (median 0.75 against 0.51 for Fe and 0.57 for
+Co). A fixed $J_\mathrm{RT}$ multiplied by a neighbour count, the usual mean-field shortcut, would be wrong by
+an order of magnitude across this chemistry.
+
+\begin{figure}[t]\centering
+\includegraphics[width=0.49\linewidth]{figures/trends_neighbours.png}\hfill
+\includegraphics[width=0.49\linewidth]{figures/trends_geometry.png}
+\caption{\textbf{The gap is not a neighbour count.} Left: $|\dE|$ against the summed first-shell TM moment;
+dotted lines are constant $J_\mathrm{eff}$. Right: $J_\mathrm{eff}$ against RE--TM distance and by host class.}
+\label{fig:trends}
+\end{figure}
+
+\subsection*{Agreement with experiment and with the explicit-4f series}
+Converting the gaps to the two-sublattice constant $J_\mathrm{RT}=|\dE|/(4S_\mathrm{R}S_\mathrm{T}Z_\mathrm{RT})$
+(Table~\ref{tab:val}), the GdFe$_2$ control reproduces the measured value to 1\,\%; Gd$_2$Fe$_{14}$B and
+GdFe$_{10}$V$_2$ are 17--26\,\% high, within the spread introduced by the $Z_\mathrm{RT}$ and $S_\mathrm{T}$
+conventions for compounds with inequivalent sites. An explicit-4f calculation on the Tb analogue of one host
+gives 172\,meV per Tb against 178 predicted from the Gd value by $(g_J-1)J$, a direct confirmation of the
+de Gennes scaling the surrogate approach relies on. The design levers were quantified on the same data
+(Fig.~\ref{fig:effects}): partial Co raises $J_\mathrm{eff}$ by $1.48\times$ (bootstrap CI 1.05--1.8) and
+is the only large resolved positive lever; RE--TM distances above 3.15\,\AA\ lower it ($0.86\times$);
+hydrogen in the RE shell collapses it ($0.10\times$, one compound, under re-examination); metalloids in the
+formula are neutral on average; and the early-TM enhancement reported by Duc for the V-concentration series
+of GdFe$_{12-x}$V$_x$ is not visible across unrelated hosts ($0.97\times$, CI 0.88--1.07), which indicates
+that it is a property of the series rather than of the element.
+
+\begin{table}[t]\centering\small
+\caption{\textbf{Validation.} $J_\mathrm{RT}$ in $10^{-22}$\,J, two-sublattice convention \citep{liebs1992}.}
+\label{tab:val}
+\begin{tabular}{llll}\toprule
+Quantity & Literature & This work & Status\\\midrule
+GdFe$_2$ $J_\mathrm{RT}$ & 2.99 \citep{liebs1993} & 2.97 & reproduced\\
+Gd$_2$Fe$_{14}$B $J_\mathrm{RT}$ & 1.46, INS \citep{liebs1992,loewenhaupt1991} & 1.84 & $+26\,\%$ (site bookkeeping)\\
+GdFe$_{10}$V$_2$ $J_\mathrm{RT}$ & 1.30 \citep{duc1998} & 1.52 & $+17\,\%$\\
+$\dE\propto S_{5d}$, Eq.~\eqref{eq:lf} & 9 compounds \citep{liebs1992,liebs1993} & 180 compounds, $r=0.89$ & confirmed at scale\\
+Campbell sign rule & heavy RE antiparallel & 180 of 180 & confirmed\\
+de Gennes scaling & $(g_J-1)J$ & Tb: 172 vs 178\,meV & confirmed\\
+Duc early-TM enhancement & series on one lattice & $0.97\times$ across hosts & not transferable\\\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]\centering
+\includegraphics[width=0.62\linewidth]{figures/principles_effects.png}
+\caption{\textbf{Design levers measured on one dataset.} Median $J_\mathrm{eff}$ of the compounds carrying
+each lever relative to the Fe-only baseline, with bootstrap 95\,\% intervals.}
+\label{fig:effects}
+\end{figure}
+
+\subsection*{A single-calculation descriptor, and its transfer to Nd and Sm}
+Equation~\eqref{eq:lf} with the law above makes a prediction that can be tested without any 4f: the TM-tied
+polarisation $\h$ is the 5d moment a rare earth would carry if it had no 4f spin, which is exactly what a
+calculation with the 4f frozen in the core reports as the RE site moment. We relaxed seventeen Nd and Sm
+compounds on ten strongly coupled hosts with f-in-core potentials, a single unconstrained calculation each
+(Methods). The resulting RE $s+p+d$ polarisation tracks the Gd-pair $\h$ of the same host at $r=0.98$
+(Fig.~\ref{fig:transfer}), with a constant ratio of $1.55\pm0.05$ for Nd and $1.62\pm0.05$ for Sm: the
+ordering of hosts by coupling transfers exactly, the scale shifts by a factor that reflects the absence of
+4f screening and the smaller Sm ion. Applied with that factor, one f-in-core relaxation yields the RE--TM
+gap, the molecular field $B_\mathrm{RT}=\dE/2\mu$ and the decoupling temperature $T^\ast=\dE_\mathrm{RE}/2k_\mathrm{B}$
+of any host, at half the cost of a constrained fm/ferri pair and without the multiple-minima problem of
+PBE+$U$ on an open 4f shell. Among the seventeen are the known ThMn$_{12}$-type phases NdFe$_{10}$V$_2$,
+SmFe$_{10}$V$_2$, NdFe$_{10}$Si$_2$ and SmFe$_{10}$Si$_2$ \citep{demooij1988,buschow1988,buschow1991}, for which the
+method gives Nd gaps of 78--80\,meV ($T^\ast\approx450$\,K) and Sm gaps of 114--118\,meV
+($T^\ast\approx670$\,K); the Sm values sit above the measured Curie temperatures of these phases
+(560--610\,K) and the Nd values below, consistent with Sm, not Nd, being the rare earth of the practical
+1:12 magnets. The same reading applied to the Sm and Y hosts of Tao et al.~\citep{tao2026}, whose reported
+f-frozen RE moments are $\h$ directly, places their compounds on the line of Fig.~\ref{fig:h} at
+Gd-equivalent gaps of 380--520\,meV, i.e.\ strongly coupled ferrimagnets, as they find.
+
+\begin{figure}[t]\centering
+\includegraphics[width=0.95\linewidth]{figures/h_transfer.png}
+\caption{\textbf{One calculation gives the coupling.} Left: RE polarisation in the f-in-core Nd and Sm
+cells against $\h$ from the Gd pair of the same host; dashed lines are through-origin fits with the ratios
+given. Right: the measured gap of each host against the f-in-core polarisation; the single slope equals
+$1574/1.53$.}
+\label{fig:transfer}
+\end{figure}
+
+The seventeen compounds also test the magnetisation side of the picture. The Fe/Co moments and volumes of
+the relaxed light-RE cells give magnetisations within 0.05\,T of the values projected from the Gd
+calculations for the Fe-rich hosts (1.6--1.7\,T with Nd in the Immm 1:12-type cells), with volume
+expansions of 0.2--2.4\,\% and residual pressures below 1.5\,kbar; the one RE-rich host, Co$_9$Fe$_5$Nd$_4$,
+expanded 5.6\,\% and fell 0.1\,T short. These are 0\,K values without spin--orbit coupling and should be
+read as upper bounds.
+
+\section*{Discussion}
+The result reduces a many-parameter problem to one. Within Fe/Co--RE intermetallics the host can change the
+RE--TM coupling only by changing the 3d spin density that reaches the RE 5d shell, and everything the design
+rules do, shortening RE--TM bonds, adding Co, opening the cage with hydrogen or metalloids, is a way of
+changing that one number. The constancy of $I_{4f\text{-}5d}$ across 28 structure types is the physical
+content: the 4f--5d exchange is an atomic property of the rare earth, and the lattice sets only $S_{5d}$.
+Three consequences follow for magnet design. First, no host lever reverses the Campbell sign; a substituent
+placed near the RE to ``flip'' it must dominate the net 3d spin of the shell, at which point the net TM
+moment, and with it the magnetisation, has been cancelled as well. The route to a high-moment RE magnet is a
+light rare earth, whose parallel moment is intrinsic, on a host whose $\h$ is large enough to lock the 4f
+anisotropy to the Fe lattice up to $T_\mathrm{C}$. Second, the levers that help are few and now have
+magnitudes: short RE--TM bonds with twelvefold coordination, partial Co, and interstitial N or C beside the
+RE; hydrogen in the shell and open frameworks are the levers that hurt. Third, the coupling of any candidate
+can be labelled with one 4f-in-core calculation, which is what makes an adaptive high-throughput search for
+light-RE magnets affordable; that search, with its stability filters and acquisition strategy, is the subject
+of a separate report.
+
+Limitations should be stated. The calibration is PBE+$U$ on Gd and is tested against three measured
+exchange constants and one explicit-4f series; a direct measurement of $\h$, for instance by X-ray magnetic
+circular dichroism at the RE $L_{2,3}$ edges of a Y or Lu analogue, would test the mediator rather than its
+consequences. Three pairs sit well above the line because their Fe sublattice relaxed to a different moment
+in the two configurations, just inside our 25\,\% tolerance; the residual from the law is itself a
+diagnostic of such pairs. The f-in-core ratio was established on seventeen compounds and ten hosts and
+should be re-measured as the light-RE set grows. And nothing here speaks to anisotropy or to the Fe--Fe
+exchange that sets $T_\mathrm{C}$, both of which must be computed separately for any candidate.
+
+\section*{Methods}
+\paragraph{Candidate set.} Formulae with Fe or Co at $\geq60$\,at.\%, one heavy rare earth (Gd--Tm) and
+$E_\mathrm{hull}\le0.2$\,eV/atom were drawn from GNoME \citep{merchant2023}, Materials Project
+\citep{jain2013}, OQMD, Alexandria and AFLOW (1\,152 formulae, 903 structures). Tb--Tm are available in VASP
+only as 4f-in-core potentials whose moment cannot be reversed, so each heavy RE was replaced by Gd (4f in
+the valence, $4f^7$, $L=0$); results transfer to the parent RE by $(g_J-1)J$. Deduplication on
+(substituted formula, space group) gave 352 compounds.
+
+\paragraph{Calculations.} VASP 6.4.3, PAW, PBE+$U$ with $U=6.7$, $J=0.7$\,eV on Gd 4f (LDAUTYPE 2), no $U$ on
+Fe/Co, ENCUT 520\,eV, 8\,000 $k$-points$\cdot$atom, LASPH, LMAXMIX 6, LORBIT 11. Each compound received two
+collinear calculations differing only in the sign of the initial Gd moment (fm: Gd parallel to the TM;
+ferri: antiparallel). Because an unconstrained SCF at this scale frequently drifts out of the initialised
+state, a two-stage protocol was used: a NUPDOWN-locked calculation with the total moment fixed from measured
+per-element moments, followed by an unconstrained static from the locked charge density; only released
+energies are compared. $\dE=E(\mathrm{ferri})-E(\mathrm{fm})$ per RE.
+
+\paragraph{Validity rules.} A pair is credible if (i) both runs converged; (ii) all RE sites have the same
+sign and moments within 1\,$\muB$; (iii) the TM sublattice moment changes by $<25$\,\% between runs;
+(iv) every other magnetic element keeps its magnitude ($<25$\,\%) and its orientation relative to the TM;
+(v) $25<|\dE|<600$\,meV per RE (the upper bound removes PBE+$U$ multiple-minima artefacts);
+(vi) neither energy is constrained. 180 of 353 pairs pass.
+
+\paragraph{Descriptors.} From the ground-state structure: TM coordination of the RE first shell (periodic
+images, cutoff $1.18\,d_\mathrm{min}$), mean and minimum RE--TM distance, Fe and Co fractions, mean 3d count,
+TM per RE, dilution, TM density, early-TM fraction, metalloid/H/N/C counts in the RE shell. From the OUTCARs:
+site-projected $s,p,d,f$ moments; $\h=-\frac12[m_{5d}(\mathrm{ferri})+m_{5d}(\mathrm{fm})]$ averaged over
+RE sites, with $m_{5d}$ the sum of the $s$, $p$ and $d$ projections. From the DOSCAR (LORBIT 11): TM $d$-band
+centre, $d$ occupation and $N(E_\mathrm{F})$. Regressions are ordinary least squares on standardised
+features; bootstrap intervals use 2\,000 resamples.
+
+\paragraph{Exchange constants.} $J_\mathrm{RT}=|\dE|/(4S_\mathrm{R}S_\mathrm{T}Z_\mathrm{RT})$ with $S_\mathrm{R}=7/2$,
+$S_\mathrm{T}=m_\mathrm{TM}/2$ (ground-state average) and $Z_\mathrm{RT}$ the first-shell TM count, following
+Ref.~\citep{liebs1992}.
+
+\paragraph{Light-RE calculations.} Nd and Sm cells were built from the ferrimagnetic Gd cell of each host by
+substitution, pre-relaxed with MACE-MP-0 \citep{batatia2023}, and relaxed in VASP (ISIF 3, Nd\_3 and Sm\_3
+f-in-core potentials, no $U$, EDIFFG $-0.02$\,eV/\AA, ENCUT 520\,eV). The RE polarisation is the $s+p+d$
+site moment of the relaxed cell; magnetisation is the Fe/Co total moment plus the free-ion light-RE moment
+($g_JJ$: Nd 3.27, Sm 0.71\,$\muB$) over the relaxed volume.
+
+\section*{Data availability}
+All inputs, outputs, per-compound tables and analysis scripts are in the NEEL repository,
+\url{https://github.com/PGaneshIyer/NEEL}. VASP PAW potentials are not redistributed; POTCAR
+specifications are included.
+
+\section*{Code availability}
+Analysis code (\texttt{analyze.py}, \texttt{exchange\_trends.py}, \texttt{apply\_5d\_method.py},
+\texttt{light\_re\_results.py}) is in the same repository.
+
+\section*{Acknowledgements}
+\todo{MAGNITO programme; NERSC allocation m2113 (Perlmutter); CNMS/ORNL; co-author contributions.}
+
+\bibliographystyle{unsrtnat}
+\bibliography{refs}
+\end{document}

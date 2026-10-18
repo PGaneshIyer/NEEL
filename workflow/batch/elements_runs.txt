@@ -1,0 +1,10 @@
+runs/elements/Fe/relax
+runs/elements/Co/relax
+runs/elements/Nd/relax
+runs/elements/Sm/relax
+runs/elements/Y/relax
+runs/elements/Lu/relax
+runs/elements/Zr/relax
+runs/elements/V/relax
+runs/elements/Si/relax
+runs/elements/Al/relax

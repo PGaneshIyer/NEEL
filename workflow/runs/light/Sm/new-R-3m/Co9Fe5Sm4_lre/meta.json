@@ -1,0 +1,11 @@
+{
+ "name": "Co9Fe5Sm4_lre",
+ "parent_host": "Co9Fe5Gd4_sub",
+ "parent_run": "ternary/Er/new-R-3m/Co9Fe5Gd4_sub",
+ "re": "Sm",
+ "re_potcar": "Sm_3",
+ "polytype": "new-R-3m",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 medium relaxed cell",
+ "purpose": "light-RE Ms + h (5d method)"
+}

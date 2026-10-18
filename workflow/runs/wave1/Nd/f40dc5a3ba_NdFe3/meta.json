@@ -1,0 +1,16 @@
+{
+ "cid": "f40dc5a3ba",
+ "wave": 1,
+ "tag": "host:Fe3Gd_sub:Nd",
+ "source": "campaign",
+ "parent": "Fe3Gd_sub",
+ "formula": "NdFe3",
+ "re_el": "Nd",
+ "h_pred": "0.205",
+ "h_sd": "0.03",
+ "gap_pred_meV": "113.0",
+ "Ms_proj_T": "1.756",
+ "E_hull_meV": "16.3",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

@@ -1,0 +1,16 @@
+{
+ "cid": "20bbea677c",
+ "wave": 1,
+ "tag": "gen:bbdb78c250_C1.CIF:Sm",
+ "source": "interstitial",
+ "parent": "bbdb78c250_C1.CIF",
+ "formula": "SmTiFe11C",
+ "re_el": "Sm",
+ "h_pred": "0.133",
+ "h_sd": "0.031",
+ "gap_pred_meV": "107.0",
+ "Ms_proj_T": "1.596",
+ "E_hull_meV": "26.6",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

@@ -1,0 +1,16 @@
+{
+ "cid": "b924fac34c",
+ "wave": 1,
+ "tag": "master:CFe17Ho2:Nd",
+ "source": "master",
+ "parent": "CFe17Ho2",
+ "formula": "Nd2Fe17C",
+ "re_el": "Nd",
+ "h_pred": "0.159",
+ "h_sd": "0.029",
+ "gap_pred_meV": "88.0",
+ "Ms_proj_T": "1.853",
+ "E_hull_meV": "20.5",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

@@ -1,0 +1,16 @@
+{
+ "cid": "58bed3f69d",
+ "wave": 1,
+ "tag": "host:CFe17Gd2_nat:Sm",
+ "source": "hosts",
+ "parent": "CFe17Gd2_nat",
+ "formula": "Sm2Fe17C",
+ "re_el": "Sm",
+ "h_pred": "0.166",
+ "h_sd": "0.031",
+ "gap_pred_meV": "133.0",
+ "Ms_proj_T": "1.659",
+ "E_hull_meV": "12.6",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

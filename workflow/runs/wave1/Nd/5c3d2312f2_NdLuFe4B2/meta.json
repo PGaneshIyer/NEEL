@@ -1,0 +1,16 @@
+{
+ "cid": "5c3d2312f2",
+ "wave": 1,
+ "tag": "host:B2Fe8GdLu_sub:Nd",
+ "source": "credible",
+ "parent": "B2Fe8GdLu_sub",
+ "formula": "NdLu(Fe4B)2",
+ "re_el": "Nd",
+ "h_pred": "0.144",
+ "h_sd": "0.029",
+ "gap_pred_meV": "80.0",
+ "Ms_proj_T": "1.537",
+ "E_hull_meV": "10.0",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

@@ -1,0 +1,16 @@
+{
+ "cid": "acef949ddc",
+ "wave": 2,
+ "tag": "gen:Gd2Fe17N3_gen_R-3m.CIF:Nd",
+ "source": "generated",
+ "parent": "Gd2Fe17N3_gen_R-3m.CIF",
+ "formula": "Nd2Fe17N3",
+ "re_el": "Nd",
+ "h_pred": "0.083",
+ "h_sd": "0.032",
+ "gap_pred_meV": "46.0",
+ "Ms_proj_T": "1.82",
+ "E_hull_meV": "18.6",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

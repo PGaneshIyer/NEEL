@@ -1,0 +1,16 @@
+{
+ "cid": "0be544c558",
+ "wave": 1,
+ "tag": "master:Fe23Gd3Y3:Nd",
+ "source": "master",
+ "parent": "Fe23Gd3Y3",
+ "formula": "Nd3Y3Fe23",
+ "re_el": "Nd",
+ "h_pred": "0.203",
+ "h_sd": "0.029",
+ "gap_pred_meV": "112.0",
+ "Ms_proj_T": "1.558",
+ "E_hull_meV": "24.2",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

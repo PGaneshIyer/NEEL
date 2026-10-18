@@ -1,0 +1,16 @@
+{
+ "cid": "e3300efcb3",
+ "wave": 1,
+ "tag": "master:Er3Fe34Sm:Nd",
+ "source": "master",
+ "parent": "Er3Fe34Sm",
+ "formula": "Nd3SmFe34",
+ "re_el": "Nd",
+ "h_pred": "0.187",
+ "h_sd": "0.029",
+ "gap_pred_meV": "103.0",
+ "Ms_proj_T": "1.809",
+ "E_hull_meV": "-1.6",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

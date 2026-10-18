@@ -1,0 +1,16 @@
+{
+ "cid": "0e6bbb13d4",
+ "wave": 1,
+ "tag": "gen:GdZnFe11_gen_Imm2.CIF:Nd",
+ "source": "generated",
+ "parent": "GdZnFe11_gen_Imm2.CIF",
+ "formula": "NdZnFe11",
+ "re_el": "Nd",
+ "h_pred": "0.189",
+ "h_sd": "0.029",
+ "gap_pred_meV": "104.0",
+ "Ms_proj_T": "1.78",
+ "E_hull_meV": "27.6",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

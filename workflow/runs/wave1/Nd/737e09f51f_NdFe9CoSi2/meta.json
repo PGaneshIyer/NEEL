@@ -1,0 +1,16 @@
+{
+ "cid": "737e09f51f",
+ "wave": 1,
+ "tag": "host:Fe5GdSi_nat:Nd:Co",
+ "source": "hosts+Co",
+ "parent": "Fe5GdSi_nat",
+ "formula": "NdFe9CoSi2",
+ "re_el": "Nd",
+ "h_pred": "0.132",
+ "h_sd": "0.029",
+ "gap_pred_meV": "73.0",
+ "Ms_proj_T": "1.681",
+ "E_hull_meV": "29.2",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

@@ -1,0 +1,16 @@
+{
+ "cid": "599ccd60da",
+ "wave": 1,
+ "tag": "host:B2Fe8GdY_sub:Nd",
+ "source": "hosts",
+ "parent": "B2Fe8GdY_sub",
+ "formula": "NdY(Fe4B)2",
+ "re_el": "Nd",
+ "h_pred": "0.151",
+ "h_sd": "0.029",
+ "gap_pred_meV": "83.0",
+ "Ms_proj_T": "1.508",
+ "E_hull_meV": "15.2",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

@@ -1,0 +1,16 @@
+{
+ "cid": "d471a7077e",
+ "wave": 1,
+ "tag": "host:Co16Dy2Mn_native:Nd",
+ "source": "campaign",
+ "parent": "Co16Dy2Mn_native",
+ "formula": "Nd2MnCo16",
+ "re_el": "Nd",
+ "h_pred": "0.15",
+ "h_sd": "0.029",
+ "gap_pred_meV": "83.0",
+ "Ms_proj_T": "1.529",
+ "E_hull_meV": "8.8",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

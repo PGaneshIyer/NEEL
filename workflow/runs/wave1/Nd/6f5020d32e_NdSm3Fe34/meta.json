@@ -1,0 +1,16 @@
+{
+ "cid": "6f5020d32e",
+ "wave": 1,
+ "tag": "master:Fe34NdTb3:Sm",
+ "source": "master",
+ "parent": "Fe34NdTb3",
+ "formula": "NdSm3Fe34",
+ "re_el": "Nd",
+ "h_pred": "0.209",
+ "h_sd": "0.032",
+ "gap_pred_meV": "115.0",
+ "Ms_proj_T": "1.706",
+ "E_hull_meV": "0.7",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

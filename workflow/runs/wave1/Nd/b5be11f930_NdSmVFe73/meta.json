@@ -1,0 +1,16 @@
+{
+ "cid": "b5be11f930",
+ "wave": 1,
+ "tag": "gen:NdSmFe21V3N0_1-12-mixed.CIF:Nd",
+ "source": "mixed",
+ "parent": "NdSmFe21V3N0_1-12-mixed.CIF",
+ "formula": "NdSm(VFe7)3",
+ "re_el": "Nd",
+ "h_pred": "0.174",
+ "h_sd": "0.03",
+ "gap_pred_meV": "96.0",
+ "Ms_proj_T": "1.646",
+ "E_hull_meV": "19.6",
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}
