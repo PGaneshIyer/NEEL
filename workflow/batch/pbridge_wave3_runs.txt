@@ -1,0 +1,13 @@
+runs/sb3/R3Fe3Sb7/Sm/relax
+runs/sb3/R3Fe3Sb7/Gd/relax
+runs/sb3/R3Fe3Sb7/Tb/relax
+runs/sb3/R3Fe3Sb7/Dy/relax
+runs/sb3/R3Fe3Sb7/Er/relax
+runs/sb3/R3Fe3Sb7/Gd@Ho/fm
+runs/sb3/R3Fe3Sb7/Gd@Ho/ferri
+runs/sb3/R3Fe3Sb7/Gd@Gd/fm
+runs/sb3/R3Fe3Sb7/Gd@Gd/ferri
+runs/sb3/R3Fe3Sb7/Gd/afm_c
+runs/sb3/R3Fe3Sb7/Gd/afm_tri
+runs/sb3/Nd2Fe16SnC3/Nd/relax
+runs/sb3/NdScFe15SiSnC3/Nd/relax

@@ -1021,6 +1021,162 @@
    "Tm"
   ]
  },
+ "p/Nd2Co12P7/Gd": {
+  "fm": {
+   "status": "converged",
+   "E0_eV": -158.51476,
+   "nupdown": 30.0,
+   "constrained": true,
+   "E_unconstrained_eV": null,
+   "constraint_penalty_meV_atom": null,
+   "volume_A3": 257.32,
+   "total_moment_uB": 29.9999,
+   "mu0Ms_T": 1.359,
+   "tm_moment_avg": null,
+   "tm_moment_total": null,
+   "re_moment_avg": 6.966,
+   "re_moment_total": 13.931,
+   "re_site_moments": [
+    6.975,
+    6.956
+   ],
+   "n_re": 2,
+   "other_moments_avg": {
+    "Co": 1.245,
+    "P": 0.037
+   }
+  },
+  "ferri": {
+   "status": "NOT_CONVERGED",
+   "E0_eV": -157.9001,
+   "nupdown": 2.0,
+   "constrained": true,
+   "E_unconstrained_eV": null,
+   "constraint_penalty_meV_atom": null,
+   "volume_A3": 257.32,
+   "total_moment_uB": 2.0,
+   "mu0Ms_T": 0.091,
+   "tm_moment_avg": null,
+   "tm_moment_total": null,
+   "re_moment_avg": -6.367,
+   "re_moment_total": -12.733,
+   "re_site_moments": [
+    -6.817,
+    -5.916
+   ],
+   "n_re": 2,
+   "other_moments_avg": {
+    "Co": 1.234,
+    "P": 0.037
+   }
+  },
+  "dE_ferri_minus_fm_meV": 614.66,
+  "dE_per_RE_meV": 307.33,
+  "ground_state": "ferromagnetic",
+  "ground_state_config": "fm",
+  "net_moment_uB": 29.9999,
+  "mu0Ms_T": 1.359,
+  "predicted_by_RE": {
+   "Gd": {
+    "net_moment_uB": 30.069,
+    "mu0Ms_T": 1.362
+   }
+  },
+  "predicted_light_RE": {
+   "Sm": {
+    "net_moment_uB": 14.649,
+    "mu0Ms_T": 0.663
+   },
+   "Nd": {
+    "net_moment_uB": 9.529,
+    "mu0Ms_T": 0.432
+   }
+  },
+  "validity": [
+   "ferri:NOT_CONVERGED"
+  ],
+  "credible": false,
+  "kind": null,
+  "polytype": null
+ },
+ "p/Nd2Fe12P7/Gd": {
+  "fm": {
+   "status": "converged",
+   "E0_eV": -171.09114,
+   "nupdown": 40.0,
+   "constrained": true,
+   "E_unconstrained_eV": null,
+   "constraint_penalty_meV_atom": null,
+   "volume_A3": 269.03,
+   "total_moment_uB": 40.0,
+   "mu0Ms_T": 1.733,
+   "tm_moment_avg": 2.143,
+   "tm_moment_total": 25.713,
+   "re_moment_avg": 6.919,
+   "re_moment_total": 13.838,
+   "re_site_moments": [
+    6.928,
+    6.91
+   ],
+   "n_re": 2,
+   "other_moments_avg": {
+    "P": -0.03
+   },
+   "kept_intended_config": true
+  },
+  "ferri": {
+   "status": "converged",
+   "E0_eV": -171.07334,
+   "nupdown": 12.0,
+   "constrained": true,
+   "E_unconstrained_eV": null,
+   "constraint_penalty_meV_atom": null,
+   "volume_A3": 269.03,
+   "total_moment_uB": 12.0,
+   "mu0Ms_T": 0.52,
+   "tm_moment_avg": 2.187,
+   "tm_moment_total": 26.238,
+   "re_moment_avg": -6.865,
+   "re_moment_total": -13.731,
+   "re_site_moments": [
+    -6.862,
+    -6.869
+   ],
+   "n_re": 2,
+   "other_moments_avg": {
+    "P": -0.01
+   },
+   "kept_intended_config": true
+  },
+  "dE_ferri_minus_fm_meV": 17.8,
+  "dE_per_RE_meV": 8.9,
+  "ground_state": "ferromagnetic",
+  "ground_state_config": "fm",
+  "net_moment_uB": 40.0,
+  "mu0Ms_T": 1.733,
+  "predicted_by_RE": {
+   "Gd": {
+    "net_moment_uB": 40.162,
+    "mu0Ms_T": 1.74
+   }
+  },
+  "predicted_light_RE": {
+   "Sm": {
+    "net_moment_uB": 24.742,
+    "mu0Ms_T": 1.072
+   },
+   "Nd": {
+    "net_moment_uB": 19.622,
+    "mu0Ms_T": 0.85
+   }
+  },
+  "validity": [
+   "dE_WITHIN_NOISE"
+  ],
+  "credible": false,
+  "kind": null,
+  "polytype": null
+ },
  "quaternary/Dy/CaCu5-RT4X/CoFe3GdY_sub": {
   "fm": {
    "status": "converged",
@@ -18044,6 +18200,251 @@
   "parent_hree": [
    "Tm"
   ]
+ },
+ "sb/Fe11Sb/Gd": {
+  "fm": {
+   "status": "converged",
+   "E0_eV": -105.84408,
+   "nupdown": 31.0,
+   "constrained": true,
+   "E_unconstrained_eV": null,
+   "constraint_penalty_meV_atom": null,
+   "volume_A3": 183.67,
+   "total_moment_uB": 31.0002,
+   "mu0Ms_T": 1.967,
+   "tm_moment_avg": 2.276,
+   "tm_moment_total": 25.034,
+   "re_moment_avg": 6.711,
+   "re_moment_total": 6.711,
+   "re_site_moments": [
+    6.711
+   ],
+   "n_re": 1,
+   "other_moments_avg": {
+    "Sb": -0.104
+   },
+   "kept_intended_config": true
+  },
+  "ferri": {
+   "status": "converged",
+   "E0_eV": -106.13756,
+   "nupdown": 17.0,
+   "constrained": true,
+   "E_unconstrained_eV": null,
+   "constraint_penalty_meV_atom": null,
+   "volume_A3": 183.67,
+   "total_moment_uB": 17.0,
+   "mu0Ms_T": 1.079,
+   "tm_moment_avg": 2.312,
+   "tm_moment_total": 25.427,
+   "re_moment_avg": -7.085,
+   "re_moment_total": -7.085,
+   "re_site_moments": [
+    -7.085
+   ],
+   "n_re": 1,
+   "other_moments_avg": {
+    "Sb": -0.1
+   },
+   "kept_intended_config": true
+  },
+  "dE_ferri_minus_fm_meV": -293.48,
+  "dE_per_RE_meV": -293.48,
+  "ground_state": "ferrimagnetic",
+  "ground_state_config": "ferri",
+  "net_moment_uB": 17.0,
+  "mu0Ms_T": 1.079,
+  "predicted_by_RE": {
+   "Gd": {
+    "net_moment_uB": 17.085,
+    "mu0Ms_T": 1.084
+   }
+  },
+  "predicted_light_RE": {
+   "Sm": {
+    "net_moment_uB": 24.795,
+    "mu0Ms_T": 1.573
+   },
+   "Nd": {
+    "net_moment_uB": 27.355,
+    "mu0Ms_T": 1.736
+   }
+  },
+  "validity": [
+   "ok"
+  ],
+  "credible": true,
+  "kind": null,
+  "polytype": null
+ },
+ "sb/Fe12B2Sb/Gd": {
+  "fm": {
+   "status": "converged",
+   "E0_eV": -153.28401,
+   "nupdown": 47.0,
+   "constrained": true,
+   "E_unconstrained_eV": null,
+   "constraint_penalty_meV_atom": null,
+   "volume_A3": 262.09,
+   "total_moment_uB": 47.0,
+   "mu0Ms_T": 2.09,
+   "tm_moment_avg": 2.243,
+   "tm_moment_total": 26.916,
+   "re_moment_avg": 6.784,
+   "re_moment_total": 20.353,
+   "re_site_moments": [
+    6.777,
+    6.788,
+    6.788
+   ],
+   "n_re": 3,
+   "other_moments_avg": {
+    "B": -0.132,
+    "Sb": -0.039
+   },
+   "kept_intended_config": true
+  },
+  "ferri": {
+   "status": "converged",
+   "E0_eV": -153.92938,
+   "nupdown": 5.0,
+   "constrained": true,
+   "E_unconstrained_eV": null,
+   "constraint_penalty_meV_atom": null,
+   "volume_A3": 262.09,
+   "total_moment_uB": 5.0,
+   "mu0Ms_T": 0.222,
+   "tm_moment_avg": 2.347,
+   "tm_moment_total": 28.168,
+   "re_moment_avg": -7.035,
+   "re_moment_total": -21.104,
+   "re_site_moments": [
+    -7.046,
+    -7.029,
+    -7.029
+   ],
+   "n_re": 3,
+   "other_moments_avg": {
+    "B": -0.112,
+    "Sb": -0.008
+   },
+   "kept_intended_config": true
+  },
+  "dE_ferri_minus_fm_meV": -645.37,
+  "dE_per_RE_meV": -215.12,
+  "ground_state": "ferrimagnetic",
+  "ground_state_config": "ferri",
+  "net_moment_uB": 5.0,
+  "mu0Ms_T": 0.222,
+  "predicted_by_RE": {
+   "Gd": {
+    "net_moment_uB": 5.104,
+    "mu0Ms_T": 0.227
+   }
+  },
+  "predicted_light_RE": {
+   "Sm": {
+    "net_moment_uB": 28.234,
+    "mu0Ms_T": 1.255
+   },
+   "Nd": {
+    "net_moment_uB": 35.914,
+    "mu0Ms_T": 1.597
+   }
+  },
+  "validity": [
+   "ok"
+  ],
+  "credible": true,
+  "kind": null,
+  "polytype": null
+ },
+ "sb/R3Fe3Sb7/Gd": {
+  "fm": {
+   "status": "converged",
+   "E0_eV": -189.37848,
+   "nupdown": 55.0,
+   "constrained": true,
+   "E_unconstrained_eV": null,
+   "constraint_penalty_meV_atom": null,
+   "volume_A3": 648.32,
+   "total_moment_uB": 55.0,
+   "mu0Ms_T": 0.989,
+   "tm_moment_avg": 2.253,
+   "tm_moment_total": 13.518,
+   "re_moment_avg": 6.902,
+   "re_moment_total": 41.412,
+   "re_site_moments": [
+    6.902,
+    6.902,
+    6.902,
+    6.902,
+    6.902,
+    6.902
+   ],
+   "n_re": 6,
+   "other_moments_avg": {
+    "Sb": -0.066
+   },
+   "kept_intended_config": true
+  },
+  "ferri": {
+   "status": "NOT_CONVERGED",
+   "E0_eV": -188.93549,
+   "nupdown": null,
+   "constrained": false,
+   "E_unconstrained_eV": null,
+   "constraint_penalty_meV_atom": null,
+   "volume_A3": 648.32,
+   "total_moment_uB": -25.999,
+   "mu0Ms_T": 0.467,
+   "tm_moment_avg": 2.554,
+   "tm_moment_total": 15.324,
+   "re_moment_avg": -6.874,
+   "re_moment_total": -41.244,
+   "re_site_moments": [
+    -6.874,
+    -6.874,
+    -6.874,
+    -6.874,
+    -6.874,
+    -6.874
+   ],
+   "n_re": 6,
+   "other_moments_avg": {
+    "Sb": 0.033
+   },
+   "kept_intended_config": true
+  },
+  "dE_ferri_minus_fm_meV": 442.99,
+  "dE_per_RE_meV": 73.83,
+  "ground_state": "ferromagnetic",
+  "ground_state_config": "fm",
+  "net_moment_uB": 55.0,
+  "mu0Ms_T": 0.989,
+  "predicted_by_RE": {
+   "Gd": {
+    "net_moment_uB": 55.588,
+    "mu0Ms_T": 0.999
+   }
+  },
+  "predicted_light_RE": {
+   "Sm": {
+    "net_moment_uB": 9.328,
+    "mu0Ms_T": 0.168
+   },
+   "Nd": {
+    "net_moment_uB": -6.032,
+    "mu0Ms_T": 0.108
+   }
+  },
+  "validity": [
+   "MIXED_CONSTRAINT",
+   "ferri:NOT_CONVERGED"
+  ],
+  "credible": false,
+  "kind": null,
+  "polytype": null
  },
  "ternary/Dy/Th2Zn17-interstitial/Co16Dy2Mn_native": {
   "fm": {

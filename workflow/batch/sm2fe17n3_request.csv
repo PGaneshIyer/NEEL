@@ -1,0 +1,3 @@
+# neel-contract v1
+req_id,structure,calc,re_el,config,potcar_set,group,walltime_hint_min,note
+e527a4922f_Sm2Fe17N3,/Users/g5q/Documents/GitHub/mentor/runs-pool/e527a4922f/POSCAR_mace,fc_relax,Sm,,mp,nitride3,120,full-loading nitride; compare Sm2Fe17 (145 meV) and Sm2Fe17C3 (101 meV)

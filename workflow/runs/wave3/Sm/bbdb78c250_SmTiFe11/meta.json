@@ -1,0 +1,16 @@
+{
+ "cid": "bbdb78c250",
+ "tag": "master:Fe11HoTi:Sm",
+ "source": "master",
+ "parent": "Fe11HoTi",
+ "formula": "SmTiFe11",
+ "re_el": "Sm",
+ "h_pred": "0.168",
+ "h_sd": "0.02",
+ "gap_pred_meV": "135",
+ "Ms_proj_T": "1.634",
+ "E_hull_meV": "1.1",
+ "wave": 3,
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

@@ -1,0 +1,1 @@
+{"req_id": "e527a4922f_Sm2Fe17N3", "structure": "/Users/g5q/Documents/GitHub/mentor/runs-pool/e527a4922f/POSCAR_mace", "calc": "fc_relax", "re_el": "Sm", "config": "", "potcar_set": "mp", "group": "nitride3", "walltime_hint_min": "120", "note": "full-loading nitride; compare Sm2Fe17 (145 meV) and Sm2Fe17C3 (101 meV)"}

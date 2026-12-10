@@ -1,0 +1,8 @@
+runs/p/Nd2Co12P7/Gd/fm
+runs/p/Nd2Co12P7/Gd/ferri
+runs/p/Nd2Co12P7/Nd/relax
+runs/p/Nd2Fe12P7/Gd/fm
+runs/p/Nd2Fe12P7/Gd/ferri
+runs/p/Nd2Fe12P7/Nd/relax
+runs/p/Ho2Co12P7/Ho/relax
+runs/p/Nd2Co12P7/Ho_on_Nd_cell/relax

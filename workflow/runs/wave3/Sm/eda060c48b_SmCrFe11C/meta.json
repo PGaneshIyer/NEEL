@@ -1,0 +1,16 @@
+{
+ "cid": "eda060c48b",
+ "tag": "gen:0d4a199105_C1.CIF:Sm",
+ "source": "interstitial",
+ "parent": "0d4a199105_C1.CIF",
+ "formula": "SmCrFe11C",
+ "re_el": "Sm",
+ "h_pred": "0.147",
+ "h_sd": "0.022",
+ "gap_pred_meV": "118",
+ "Ms_proj_T": "1.626",
+ "E_hull_meV": "31.8",
+ "wave": 3,
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

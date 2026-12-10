@@ -1,0 +1,9 @@
+runs/sb/R3Fe3Sb7/Gd/fm
+runs/sb/R3Fe3Sb7/Gd/ferri
+runs/sb/Fe11Sb/Gd/fm
+runs/sb/Fe11Sb/Gd/ferri
+runs/sb/Fe12B2Sb/Gd/fm
+runs/sb/Fe12B2Sb/Gd/ferri
+runs/p/Nd2Fe12P7/Gd/fm
+runs/p/Nd2Fe12P7/Gd/ferri
+runs/p/Nd2Co12P7/Gd/fm

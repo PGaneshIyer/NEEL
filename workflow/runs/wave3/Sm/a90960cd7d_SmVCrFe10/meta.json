@@ -1,0 +1,16 @@
+{
+ "cid": "a90960cd7d",
+ "tag": "gen:SmVCrFe10__GdFe12_sg139_13.CIF:Sm",
+ "source": "compose",
+ "parent": "SmVCrFe10__GdFe12_sg139_13.CIF",
+ "formula": "SmVCrFe10",
+ "re_el": "Sm",
+ "h_pred": "0.144",
+ "h_sd": "0.009",
+ "gap_pred_meV": "115",
+ "Ms_proj_T": "1.527",
+ "E_hull_meV": "-5.1",
+ "wave": 3,
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

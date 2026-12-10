@@ -1,0 +1,16 @@
+{
+ "cid": "e3c7a51189",
+ "tag": "gen:Sm2TiFe16__Gd2Fe17_sg166_19.CIF:Sm",
+ "source": "compose",
+ "parent": "Sm2TiFe16__Gd2Fe17_sg166_19.CIF",
+ "formula": "Sm2TiFe16",
+ "re_el": "Sm",
+ "h_pred": "0.176",
+ "h_sd": "0.025",
+ "gap_pred_meV": "141",
+ "Ms_proj_T": "1.575",
+ "E_hull_meV": "-3.2",
+ "wave": 3,
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

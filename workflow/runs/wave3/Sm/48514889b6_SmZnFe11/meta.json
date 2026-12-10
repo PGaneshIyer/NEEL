@@ -1,0 +1,16 @@
+{
+ "cid": "48514889b6",
+ "tag": "gen:GdZnFe11_gen_Imm2.CIF:Sm",
+ "source": "generated",
+ "parent": "GdZnFe11_gen_Imm2.CIF",
+ "formula": "SmZnFe11",
+ "re_el": "Sm",
+ "h_pred": "0.16",
+ "h_sd": "0.008",
+ "gap_pred_meV": "129",
+ "Ms_proj_T": "1.625",
+ "E_hull_meV": "18.3",
+ "wave": 3,
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

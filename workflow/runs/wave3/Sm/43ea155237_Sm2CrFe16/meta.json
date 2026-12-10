@@ -1,0 +1,16 @@
+{
+ "cid": "43ea155237",
+ "tag": "gen:Sm2CrFe16__Gd2Fe17_sg166_19.CIF:Sm",
+ "source": "compose",
+ "parent": "Sm2CrFe16__Gd2Fe17_sg166_19.CIF",
+ "formula": "Sm2CrFe16",
+ "re_el": "Sm",
+ "h_pred": "0.17",
+ "h_sd": "0.017",
+ "gap_pred_meV": "137",
+ "Ms_proj_T": "1.598",
+ "E_hull_meV": "-0.1",
+ "wave": 3,
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

@@ -1,0 +1,12 @@
+runs/light/Nd/new-R3m/CoFe13NdY3_lre/tc/FM
+runs/light/Nd/new-R3m/CoFe13NdY3_lre/tc/AFMz
+runs/light/Nd/new-R3m/CoFe13NdY3_lre/tc/AFMxy
+runs/light/Nd/new-R3m/CoFe13NdY3_lre/tc/FImin
+runs/light/Sm/new-Pmmm/Fe10SmY_lre/tc/FM
+runs/light/Sm/new-Pmmm/Fe10SmY_lre/tc/AFMz
+runs/light/Sm/new-Pmmm/Fe10SmY_lre/tc/AFMxy
+runs/light/Sm/new-Pmmm/Fe10SmY_lre/tc/FImin
+runs/light/Sm/new-R3m/Fe14SmY3_lre/tc/FM
+runs/light/Sm/new-R3m/Fe14SmY3_lre/tc/AFMz
+runs/light/Sm/new-R3m/Fe14SmY3_lre/tc/AFMxy
+runs/light/Sm/new-R3m/Fe14SmY3_lre/tc/FImin

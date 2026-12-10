@@ -94,9 +94,11 @@ def _outcar_numbers(d):
     if blk > 0:
         from pymatgen.core import Structure
         s = Structure.from_file(os.path.join(d, "POSCAR")); els = [sp.symbol for sp in s.species]
+        hdr = t[blk:].splitlines()[2].split()                 # "# of ion s p d [f] tot": take the l-channels, not tot
+        nch = len(hdr) - 4                                      # header "# of ion s p d [f] tot" -> 3 or 4 channels
         lines = t[blk:].splitlines()[4:4 + len(els)]
         try:
-            site = [[els[i]] + [float(x) for x in l.split()[1:5]] for i, l in enumerate(lines)]
+            site = [[els[i]] + [float(x) for x in l.split()[1:1 + nch]] + ([0.0] if nch == 3 else []) for i, l in enumerate(lines)]
             row["site_moments"] = json.dumps(site)
             tm = [sum(x[1:]) for x in site if x[0] in TM]; re_ = [x for x in site if x[0] not in TM and x[0] not in {"B", "C", "N", "H", "Al", "Si", "Sb", "Ge", "Sn", "Ti", "V", "Zr", "Nb", "Hf", "Ta", "W", "Mo", "Cr", "Y", "Lu", "Sc"}]
             row["tm_moment_total_uB"] = round(sum(tm), 3); row["tm_moment_avg_uB"] = round(sum(tm) / len(tm), 3) if tm else None

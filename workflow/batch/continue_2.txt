@@ -1,0 +1,14 @@
+runs/wave2/Nd/e077a52195_Nd4Fe34N/relax
+runs/wave2/Sm/b0fa0049db_Sm4Fe34N/relax
+runs/wave2/Sm/89b67aa131_Sm3YFe34N/relax
+runs/wave2/Sm/194f98a612_Pr3SmFe34N/relax
+runs/wave2/Nd/1ed70138bc_NdSc2Fe9/relax
+runs/wave2/Nd/49d3a77110_Nd3YFe34N/relax
+runs/wave2/Nd/c53689b4a8_Nd3SmFe34N/relax
+runs/wave2/Nd/df9bee6c63_Pr3NdFe34N/relax
+runs/light/Nd/new-R3m/CoFe13NdY3_lre/relax
+runs/p/Nd2Fe12P7/Nd/relax
+runs/p/Nd2Co12P7/Ho_on_Nd_cell/relax
+runs/p/Nd2Co12P7/Gd/fm
+runs/p/Nd2Co12P7/Gd/ferri
+runs/p/Ho2Co12P7/Ho/relax

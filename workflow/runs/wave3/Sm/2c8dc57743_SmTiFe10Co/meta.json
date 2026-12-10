@@ -1,0 +1,16 @@
+{
+ "cid": "2c8dc57743",
+ "tag": "gen:SmTiFe10Co__GdFe12_sg139_13.CIF:Sm",
+ "source": "compose",
+ "parent": "SmTiFe10Co__GdFe12_sg139_13.CIF",
+ "formula": "SmTiFe10Co",
+ "re_el": "Sm",
+ "h_pred": "0.156",
+ "h_sd": "0.04",
+ "gap_pred_meV": "125",
+ "Ms_proj_T": "1.601",
+ "E_hull_meV": "4.0",
+ "wave": 3,
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

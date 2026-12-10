@@ -1,0 +1,16 @@
+{
+ "cid": "298d5d73c9",
+ "tag": "gen:GdTaFe11_gen_Imm2.CIF:Sm",
+ "source": "generated",
+ "parent": "GdTaFe11_gen_Imm2.CIF",
+ "formula": "SmTaFe11",
+ "re_el": "Sm",
+ "h_pred": "0.174",
+ "h_sd": "0.024",
+ "gap_pred_meV": "140",
+ "Ms_proj_T": "1.603",
+ "E_hull_meV": "23.0",
+ "wave": 3,
+ "mode": "relax_isif3_f_in_core",
+ "start": "MACE-MP-0 relaxed cell"
+}

@@ -104,6 +104,10 @@ def main():
     runs = sorted(glob.glob(os.path.join(HERE, "runs", "light", "*", "*", "*", "relax")))
     rows = [parse(d) for d in runs]
     # Gd parent volume for the comparison column
+    import sys                                   # HOSTS lives in the MENTOR repo since the carve-out
+    for _p in (os.getcwd(), os.environ.get("MENTOR_ROOT", os.path.join(HERE, "..", "..", "mentor", "mentor"))):
+        if os.path.isfile(os.path.join(_p, "light_re_hull.py")) and _p not in sys.path:
+            sys.path.insert(0, _p)
     from light_re_hull import HOSTS
     res = json.load(open(os.path.join(HERE, "results.json")))
     for r in rows:

@@ -1,0 +1,3 @@
+runs/sb/R3Fe3Sb7/Gd/ferri
+runs/sb/Fe12B2Sb/Gd/fm
+runs/light/Sm/new-R3m/Fe14SmY3_lre/relax

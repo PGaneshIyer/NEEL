@@ -13,6 +13,10 @@ runs/sb/Fe11Sb/     Fe-rich antimonide from the pool (GdFe11Sb_gen_Imm2 -> 1:12 
 runs/sb/Fe12B2Sb/   Gd3Fe12B2Sb_gen_Cmmm (pool cell 35beda370e with Nd->Gd)
     Gd/{fm,ferri}
 9 runs -> batch/sb_runs.txt.  Needs VASP_PP_PATH for POTCAR assembly.
+
+--phosphides: the 1997 precedent (Reehuis et al., J. Alloys Compd. 261, 1) in Zr2Fe12P7-type Ln2Co12P7, Nd antiparallel
+and Ho parallel to Co by neutron diffraction. runs/p/<cell>/: Nd2Co12P7 (Gd pair + Nd relax), Ho2Co12P7 (Ho relax),
+Nd2Fe12P7 (Gd pair + Nd relax; the Fe analogue, MP hull 0). 8 runs -> batch/p_runs.txt.
 """
 import json, os
 import numpy as np
@@ -53,7 +57,23 @@ def write_run(s, d, mode, re_el, config=None):
 def swap(s, a, b):
     t = s.copy(); t.replace_species({a: b}); return t
 
+def phosphides():
+    made = []; base = os.path.join(HERE, "runs", "p"); S = os.path.join(HERE, "structures", "phosphides")
+    nd_co = Structure.from_file(os.path.join(S, "Nd2Co12P7.cif")); ho_co = Structure.from_file(os.path.join(S, "Ho2Co12P7.cif"))
+    nd_fe = Structure.from_file(os.path.join(S, "Nd2Fe12P7.cif"))
+    for name, s in (("Nd2Co12P7", nd_co), ("Nd2Fe12P7", nd_fe)):
+        for c in ("fm", "ferri"):
+            made.append(write_run(swap(s, "Nd", "Gd"), os.path.join(base, name, "Gd", c), "pair", "Gd", c))
+        made.append(write_run(s, os.path.join(base, name, "Nd", "relax"), "fc", "Nd"))
+    made.append(write_run(ho_co, os.path.join(base, "Ho2Co12P7", "Ho", "relax"), "fc", "Ho"))
+    made.append(write_run(swap(nd_co, "Nd", "Ho"), os.path.join(base, "Nd2Co12P7", "Ho_on_Nd_cell", "relax"), "fc", "Ho"))
+    out = os.path.join(HERE, "batch", "p_runs.txt"); open(out, "w").write("\n".join(made) + "\n")
+    print(f"{len(made)} runs -> batch/p_runs.txt")
+
 def main():
+    import sys
+    if "--phosphides" in sys.argv:
+        return phosphides()
     made = []
     base = os.path.join(HERE, "runs", "sb")
     nd = Structure.from_file(os.path.join(HERE, "analysis", "omatg", "Nd3Fe3Sb7_mp.cif"))
