@@ -1,0 +1,12 @@
+runs/elements/C/relax
+runs/elements/Cr/relax
+runs/elements/Ga/relax
+runs/elements/Hf/relax
+runs/elements/Mo/relax
+runs/elements/Nb/relax
+runs/elements/Ni/relax
+runs/elements/Re/relax
+runs/elements/Ta/relax
+runs/elements/Ti/relax
+runs/elements/W/relax
+runs/elements/Zn/relax

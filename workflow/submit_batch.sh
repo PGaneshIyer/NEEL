@@ -161,14 +161,14 @@ for ree in $HREES; do
     sizing_src="explicit"
     nodes="$PACK_NODES"
   fi
-  [ "$nodes" -gt "$n" ] && nodes="$n"
+  [ "$nodes" -gt $(( n * ${NODES_PER_RUN:-1} )) ] && nodes=$(( n * ${NODES_PER_RUN:-1} ))
 
   # Walltime. In ARRAY mode the clock is per task, so one run's allowance is
   # enough. In PACKED mode one job must cover every wave through the queue:
   # waves = ceil(runs / nodes), so the limit has to grow with the group.
   wall="$WALLTIME"
   waves=1
-  [ "$PACK_NODES" != "0" ] && waves=$(( (n + nodes - 1) / nodes ))
+  [ "$PACK_NODES" != "0" ] && waves=$(( (n * ${NODES_PER_RUN:-1} + nodes - 1) / nodes ))
   if [ -n "${WALLTIME_OPT:-}" ]; then
     wall="$WALLTIME_OPT"; unset WALLTIME_OPT
   elif [ "$WALLTIME" = "auto" ]; then
@@ -187,6 +187,7 @@ for ree in $HREES; do
       -e "s/__ARRAYMAX__/$((n - 1))/" \
       -e "s/__NODES__/${nodes}/" \
       -e "s/__WALLTIME__/${wall}/" \
+      -e "s/__NPR__/${NODES_PER_RUN:-1}/" \
       -e "s|__LOGDIR__|$PWD/batch/logs|" \
       -e "s|__MANIFEST__|$PWD/$manifest|" \
       "$TEMPLATE" > "$job"

@@ -26,11 +26,13 @@ export SLURM_CPU_BIND=cores
 
 MANIFEST="__MANIFEST__"
 NODES=__NODES__
+NPR=__NPR__                       # nodes per run (1 = one run per node)
+WORKERS=$(( NODES / NPR ))
 TOTAL=$(wc -l < "$MANIFEST" | tr -d ' ')
 CTR="${MANIFEST}.ctr.$SLURM_JOB_ID"
 LOCK="${MANIFEST}.lock.$SLURM_JOB_ID"
 echo 0 > "$CTR"; touch "$LOCK"
-echo "packed job: $TOTAL runs over $NODES nodes"
+echo "packed job: $TOTAL runs over $NODES nodes, $NPR node(s) per run, $WORKERS at a time"
 
 next_index() {   # atomically pop the next task index
     flock "$LOCK" bash -c "i=\$(cat '$CTR'); echo \$((i+1)) > '$CTR'; echo \$i"
@@ -71,7 +73,7 @@ worker() {
             cd "$d" || exit 1
             # record which node actually ran this, so packing can be verified
             srun --exclusive -N 1 -n 1 hostname > .node 2>/dev/null || true
-            srun --exclusive -N 1 -n 4 -c 32 --cpu-bind=cores \
+            srun --exclusive -N "$NPR" -n $(( 4 * NPR )) --ntasks-per-node=4 -c 32 --cpu-bind=cores \
                  --gpus-per-node=4 --gpu-bind=none vasp_std > vasp.log 2>&1
         ) || rc=$?
         local dt=$(( $(date +%s) - t0 ))
@@ -85,7 +87,7 @@ worker() {
     done
 }
 
-for w in $(seq 1 "$NODES"); do worker "$w" & done
+for w in $(seq 1 "$WORKERS"); do worker "$w" & done
 wait
 rm -f "$FAILS"
 
@@ -94,7 +96,7 @@ rm -f "$FAILS"
 # point of packed mode was lost - check the step geometry before resubmitting.
 echo "--- packing check ---"
 # ties: count ENDs (field3=0) before STARTs (field3=1) so peak is not inflated
-sort -k2,2n -k3,3n "$PROGRESS" | awk -v want="$NODES" '
+sort -k2,2n -k3,3n "$PROGRESS" | awk -v want="$WORKERS" '
   {cur += $1; if (cur > peak) peak = cur}
   END {
     printf "peak concurrent runs: %d (requested %d nodes)\n", peak, want
